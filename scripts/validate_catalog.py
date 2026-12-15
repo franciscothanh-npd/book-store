@@ -12,7 +12,8 @@ CATALOGUE = ROOT / "books.json"
 ID_PATTERN = re.compile(r"^BOOK-[0-9]{3,}$")
 REQUIRED = (
     "id", "title", "author", "category", "description", "language",
-    "updatedAt", "visibility", "approved", "ownerApproved", "rightsChecked", "formats"
+    "updatedAt", "visibility", "approved", "ownerApproved", "rightsChecked", "formats",
+    "approvalDate", "rightsNote"
 )
 FORMAT_KEYS = {"pdf", "docx", "epub"}
 
@@ -82,10 +83,14 @@ def main():
             if book.get(flag) is not True:
                 errors.append(f"{label}.{flag}: must be true before public listing")
 
-        try:
-            date.fromisoformat(book["updatedAt"])
-        except Exception:
-            errors.append(f"{label}.updatedAt: expected YYYY-MM-DD")
+        for date_field in ("updatedAt", "approvalDate"):
+            try:
+                date.fromisoformat(book[date_field])
+            except Exception:
+                errors.append(f"{label}.{date_field}: expected YYYY-MM-DD")
+
+        if not isinstance(book["rightsNote"], str) or len(book["rightsNote"].strip()) < 5:
+            errors.append(f"{label}.rightsNote: record the rights review outcome")
 
         formats = book.get("formats")
         if not isinstance(formats, dict) or not formats:
