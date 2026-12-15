@@ -7,7 +7,7 @@
 - Search by title, subtitle, author, category, description and tags.
 - Category filters and sorting.
 - Book detail dialog.
-- Optional online reader link.
+- Optional online reading link (opens in a separate tab).
 - PDF, DOCX and EPUB download links.
 - Empty catalogue state until approved books are added.
 - Public catalogue filter requires explicit public visibility, owner approval and rights review.
@@ -44,10 +44,11 @@ Run from the repository root:
 
 ```bash
 python scripts/validate_catalog.py
-python tests/test_publishing_engine.py
+python scripts/test_validate_catalog.py
+node scripts/test_frontend.js
 ```
 
-The catalogue validator uses only Python's standard library and checks metadata, duplicate IDs, owner-approval evidence, rights-review evidence, date format, URL safety and local asset existence. The Publishing Engine integration test suite requires its Python dependencies and checks build outputs, EPUB integrity, hash reporting and overwrite protection.
+The catalogue validator and its Python regression tests use only the standard library. The frontend regression tests use Node.js and check publication gates, ISO dates, HTML escaping and unsafe resource URLs. Run the Publishing Engine's separate integration suite from its extracted package folder; it requires the dependencies in that package's requirements.txt.
 
 ## Local preview
 Open `index.html` using a local static server so that `fetch("./books.json")` works. For example:
