@@ -46,9 +46,13 @@ Run from the repository root:
 python scripts/validate_catalog.py
 python scripts/test_validate_catalog.py
 node scripts/test_frontend.js
+# Browser smoke QA (requires Playwright + Chromium)
+npm install --no-save playwright@1.56.1
+npx playwright install chromium
+node scripts/browser_smoke.cjs
 ```
 
-The catalogue validator and its Python regression tests use only the standard library. The frontend regression tests use Node.js and check publication gates, ISO dates, HTML escaping and unsafe resource URLs. Run the Publishing Engine's separate integration suite from its extracted package folder; it requires the dependencies in that package's requirements.txt.
+The catalogue validator and its Python regression tests use only the standard library. The frontend regression tests use Node.js and check publication gates, ISO dates, HTML escaping and unsafe resource URLs. The browser smoke suite uses Playwright/Chromium to check catalogue filtering, search, detail dialog, reader navigation and mobile overflow; CI runs this suite automatically. Run the Publishing Engine's separate integration suite from its extracted package folder; it requires the dependencies in that package's requirements.txt.
 
 ## Local preview
 Open `index.html` using a local static server so that `fetch("./books.json")` works. For example:
