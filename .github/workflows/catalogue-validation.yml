@@ -21,6 +21,8 @@ jobs:
           python-version: "3.x"
       - name: Check JavaScript syntax
         run: node --check app.js
+      - name: Test frontend publication gates and URL safety
+        run: node scripts/test_frontend.js
       - name: Run catalogue validator regression tests
         run: python scripts/test_validate_catalog.py
       - name: Validate current public catalogue
