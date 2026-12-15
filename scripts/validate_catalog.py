@@ -30,10 +30,11 @@ def check_resource(value, label, errors):
         if parsed.scheme != "https" or not parsed.netloc or parsed.username or parsed.password:
             errors.append(f"{label}: only HTTPS external URLs are permitted")
         return
-    if raw.startswith("//") or "\\" in raw:
+    decoded_path = unquote(parsed.path)
+    if raw.startswith("//") or "\\" in raw or "\\" in decoded_path:
         errors.append(f"{label}: protocol-relative paths and backslashes are not permitted")
         return
-    path_part = unquote(parsed.path).lstrip("/")
+    path_part = decoded_path.lstrip("/")
     target = (ROOT / path_part).resolve()
     try:
         target.relative_to(ROOT.resolve())
