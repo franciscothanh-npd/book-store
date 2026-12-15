@@ -32,10 +32,13 @@ def check_resource(value, label, errors):
             errors.append(f"{label}: only HTTPS external URLs are permitted")
         return
     decoded_path = unquote(parsed.path)
-    if raw.startswith("//") or "\\" in raw or "\\" in decoded_path:
-        errors.append(f"{label}: protocol-relative paths and backslashes are not permitted")
+    if raw.startswith("/") or "\\" in raw or "\\" in decoded_path:
+        errors.append(f"{label}: paths must be repository-relative and cannot contain backslashes")
         return
-    path_part = decoded_path.lstrip("/")
+    if any(segment in {".", ".."} for segment in decoded_path.split("/")):
+        errors.append(f"{label}: dot-segment paths are not permitted")
+        return
+    path_part = decoded_path
     target = (ROOT / path_part).resolve()
     try:
         target.relative_to(ROOT.resolve())
