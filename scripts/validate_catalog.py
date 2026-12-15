@@ -88,6 +88,8 @@ def main():
 
         for date_field in ("updatedAt", "approvalDate"):
             try:
+                if not isinstance(book[date_field], str) or not re.fullmatch(r"\\d{4}-\\d{2}-\\d{2}", book[date_field]):
+                    raise ValueError("not ISO calendar date")
                 date.fromisoformat(book[date_field])
             except Exception:
                 errors.append(f"{label}.{date_field}: expected YYYY-MM-DD")
