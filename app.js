@@ -35,9 +35,10 @@ function safeResourceUrl(value) {
   if (raw.startsWith("//")) return "";
   try {
     const parsed = new URL(raw, window.location.href);
+    const hasExplicitScheme = /^[a-z][a-z0-9+.-]*:/i.test(raw);
     const sameOrigin = parsed.origin === window.location.origin;
+    if (hasExplicitScheme && parsed.protocol !== "https:") return "";
     if (!sameOrigin && parsed.protocol !== "https:") return "";
-    if (parsed.protocol !== "https:" && !sameOrigin) return "";
     if (parsed.username || parsed.password) return "";
     return raw;
   } catch {
