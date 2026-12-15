@@ -33,6 +33,8 @@ The front-end also filters records unless all of these are true:
 - `approved === true`
 - `ownerApproved === true`
 - `rightsChecked === true`
+- `approvalDate` is recorded
+- `rightsNote` documents the rights review outcome
 
 This front-end filter is a usability safeguard, not access control. It does not make unapproved files private.
 
@@ -43,7 +45,7 @@ Run from the repository root:
 python scripts/validate_catalog.py
 ```
 
-The validator uses only Python's standard library and checks metadata, duplicate IDs, approval flags, date format, URL safety and local asset existence.
+The validator uses only Python's standard library and checks metadata, duplicate IDs, owner-approval evidence, rights-review evidence, date format, URL safety and local asset existence.
 
 ## Local preview
 Open `index.html` using a local static server so that `fetch("./books.json")` works. For example:
