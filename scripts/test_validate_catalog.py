@@ -117,6 +117,20 @@ class CatalogueValidatorTests(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("only HTTPS external URLs", result.stdout)
 
+    def test_root_relative_path_is_rejected(self):
+        book = approved_book()
+        book["formats"] = {"pdf": "/books/BOOK-001/book.pdf"}
+        result = self.run_catalogue([book])
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("repository-relative", result.stdout)
+
+    def test_encoded_path_traversal_is_rejected(self):
+        book = approved_book()
+        book["formats"] = {"pdf": "%2e%2e/outside.pdf"}
+        result = self.run_catalogue([book])
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("dot-segment paths", result.stdout)
+
     def test_approval_date_is_required(self):
         book = approved_book()
         del book["approvalDate"]
