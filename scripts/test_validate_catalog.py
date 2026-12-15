@@ -139,5 +139,19 @@ class CatalogueValidatorTests(unittest.TestCase):
         self.assertIn("missing fields", result.stdout)
         self.assertIn("approvalDate", result.stdout)
 
+    def test_compact_date_format_is_rejected(self):
+        book = approved_book()
+        book["approvalDate"] = "20261215"
+        result = self.run_catalogue([book])
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("expected YYYY-MM-DD", result.stdout)
+
+    def test_invalid_calendar_date_is_rejected(self):
+        book = approved_book()
+        book["updatedAt"] = "2026-02-30"
+        result = self.run_catalogue([book])
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("expected YYYY-MM-DD", result.stdout)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
