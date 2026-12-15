@@ -68,6 +68,7 @@ const server = http.createServer((req, res) => {
     page.on("pageerror", error => errors.push(error.message));
     await page.route("https://fonts.googleapis.com/**", route => route.abort());
     await page.route("https://fonts.gstatic.com/**", route => route.abort());
+    await page.context().route("https://example.test/**", route => route.fulfill({ status: 200, contentType: "text/html", body: "<title>Reader test</title>" }));
     await page.goto(`http://127.0.0.1:${port}/`, { waitUntil: "domcontentloaded" });
     await page.locator(".book-card").first().waitFor();
     assert.equal(await page.locator(".book-card").count(), 1, "draft must not appear in public catalogue");
