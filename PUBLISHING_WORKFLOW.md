@@ -29,6 +29,7 @@ Only files intended for public access should be placed in this public repository
 
 ## Catalogue record
 - The website reads `books.json` at the repository root.
+- The local Publishing Engine produces DOCX/PDF/EPUB and a technical `BUILD_REPORT.json`; see `PUBLISHING_ENGINE_INTEGRATION.md` for the controlled handoff.
 - `books.json` is a JSON array.
 - `book.schema.json` defines the metadata shape.
 - `templates/book.json` is a non-publication draft template; do not copy it unchanged into the catalogue.
