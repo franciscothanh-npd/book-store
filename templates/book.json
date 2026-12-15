@@ -1,0 +1,25 @@
+{
+  "id": "BOOK-001",
+  "title": "",
+  "subtitle": "",
+  "author": "",
+  "category": "",
+  "description": "",
+  "language": "vi",
+  "year": "",
+  "updatedAt": "YYYY-MM-DD",
+  "tags": [],
+  "cover": "books/BOOK-001/cover.png",
+  "readerUrl": "",
+  "formats": {
+    "pdf": "books/BOOK-001/book.pdf",
+    "docx": "books/BOOK-001/book.docx",
+    "epub": "books/BOOK-001/book.epub"
+  },
+  "visibility": "DRAFT",
+  "approved": false,
+  "ownerApproved": false,
+  "rightsChecked": false,
+  "approvalDate": "",
+  "rightsNote": ""
+}
