@@ -1,0 +1,42 @@
+name: Validate public book catalogue
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-catalogue:
+    name: Check public catalogue and release approvals
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Check JavaScript syntax
+        run: node --check app.js
+      - name: Install Playwright and Chromium for browser QA
+        run: |
+          npm install --no-save playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Run desktop and mobile browser smoke QA
+        run: node scripts/browser_smoke.cjs
+      - name: Upload mobile browser screenshot
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: book-store-browser-qa
+          path: browser-qa-mobile.png
+          if-no-files-found: ignore
+      - name: Test frontend publication gates and URL safety
+        run: node scripts/test_frontend.js
+      - name: Run catalogue validator regression tests
+        run: python scripts/test_validate_catalog.py
+      - name: Validate current public catalogue
+        run: python scripts/validate_catalog.py

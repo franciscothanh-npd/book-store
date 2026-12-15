@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://franciscothanh-npd.github.io/book-store/book.schema.json",
+  "title": "AI BOOK CREATOR ULTIMATE - Public Book Record",
+  "description": "Metadata for a book that has passed rights review and explicit Project Owner approval for public release.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "author",
+    "category",
+    "description",
+    "language",
+    "updatedAt",
+    "visibility",
+    "approved",
+    "ownerApproved",
+    "rightsChecked",
+    "formats",
+    "approvalDate",
+    "rightsNote"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^BOOK-[0-9]{3,}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "author": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "type": "string",
+      "minLength": 2
+    },
+    "year": {
+      "type": [
+        "integer",
+        "string"
+      ]
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "cover": {
+      "type": "string",
+      "minLength": 1
+    },
+    "readerUrl": {
+      "type": "string",
+      "minLength": 1
+    },
+    "formats": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "pdf": {
+          "type": "string",
+          "minLength": 1
+        },
+        "docx": {
+          "type": "string",
+          "minLength": 1
+        },
+        "epub": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "visibility": {
+      "const": "PUBLIC"
+    },
+    "approved": {
+      "const": true
+    },
+    "ownerApproved": {
+      "const": true
+    },
+    "rightsChecked": {
+      "const": true
+    },
+    "approvalDate": {
+      "type": "string",
+      "format": "date",
+      "minLength": 10
+    },
+    "rightsNote": {
+      "type": "string",
+      "minLength": 5
+    }
+  }
+}

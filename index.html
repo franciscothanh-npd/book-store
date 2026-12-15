@@ -10,6 +10,7 @@
   <script src="app.js" defer></script>
 </head>
 <body>
+  <noscript><p class="empty-state">Vui lòng bật JavaScript để sử dụng thư viện sách trực tuyến.</p></noscript>
   <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
   <header class="site-header">
     <div class="container header-inner">
@@ -89,9 +90,5 @@
     <div id="book-detail-content"></div>
   </dialog>
 
-  <dialog id="reader-dialog" class="reader-dialog">
-    <div class="reader-bar"><strong id="reader-title">Đọc sách</strong><button id="reader-close" class="dialog-close" aria-label="Đóng trình đọc">×</button></div>
-    <iframe id="reader-frame" title="Nội dung sách" src="about:blank"></iframe>
-  </dialog>
 </body>
 </html>
