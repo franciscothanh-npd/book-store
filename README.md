@@ -22,12 +22,12 @@
 - `scripts/validate_catalog.py` – pre-release catalogue validator.
 - `PUBLISHING_WORKFLOW.md` – release governance and owner-approval procedure.
 - `DEPLOYMENT_GUIDE.md` – manual GitHub Pages deployment steps.
-- `PUBLISHING_ENGINE_INTEGRATION.md` – controlled handoff from local DOCX/PDF/EPUB production to the public catalogue.
+- `PUBLISHING_ENGINE_INTEGRATION.md` – controlled handoff from the local Publishing Engine to the public catalogue.
 
 ## Security and publication rules
 This is a static site in a public GitHub repository. It has no authentication, private file storage, or protected downloads. A file committed to this repository can be accessed by the public even if the website does not display a link to it.
 
-Only place assets in this repository after manuscript QA, rights review and explicit Project Owner approval for public release. Never commit internal drafts, private manuscripts, confidential review reports, personal data or private Drive links.
+Only place assets in this repository after manuscript QA, rights review and explicit Project Owner approval for public release. Never commit internal drafts, private manuscripts, confidential review reports, build reports, rights registers, personal data or private Drive links.
 
 The front-end also filters records unless all of these are true:
 - `visibility === "PUBLIC"`
@@ -38,6 +38,9 @@ The front-end also filters records unless all of these are true:
 - `rightsNote` documents the rights review outcome
 
 This front-end filter is a usability safeguard, not access control. It does not make unapproved files private.
+
+## Publishing Engine baseline
+The local Windows Publishing Engine v1.0.4 is the current tested handoff package. The Project Owner reported 13/13 automated regression tests PASS and a successful DOCX/PDF/EPUB fixture build. See `PUBLISHING_ENGINE_INTEGRATION.md` for scope and limitations. This is not an approval to publish any book.
 
 ## Validate the catalogue
 Run from the repository root:
