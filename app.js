@@ -8,9 +8,6 @@ const categoryFilters = document.getElementById("categories");
 const countNode = document.getElementById("book-count");
 const bookDialog = document.getElementById("book-dialog");
 const detailContent = document.getElementById("book-detail-content");
-const readerDialog = document.getElementById("reader-dialog");
-const readerFrame = document.getElementById("reader-frame");
-const readerTitle = document.getElementById("reader-title");
 
 let allBooks = [];
 let activeCategory = "all";
@@ -25,6 +22,15 @@ function escapeHtml(value) {
 
 function safeText(value, fallback = "") {
   return typeof value === "string" && value.trim() ? value.trim() : fallback;
+}
+
+function isIsoDate(value) {
+  if (typeof value !== "string" || !/^\\d{4}-\\d{2}-\\d{2}$/.test(value)) return false;
+  const [year, month, day] = value.split("-").map(Number);
+  const date = new Date(Date.UTC(year, month - 1, day));
+  return date.getUTCFullYear() === year &&
+    date.getUTCMonth() === month - 1 &&
+    date.getUTCDate() === day;
 }
 
 // Permit same-site relative paths and HTTPS URLs only. Reject javascript:, data:,
@@ -68,9 +74,25 @@ function isPublicBook(book) {
     book.approved === true &&
     book.ownerApproved === true &&
     book.rightsChecked === true &&
+    isIsoDate(book.approvalDate) &&
+    typeof book.rightsNote === "string" &&
+    book.rightsNote.trim().length >= 5 &&
+    isIsoDate(book.updatedAt) &&
     typeof book.id === "string" &&
+    /^BOOK-[0-9]{3,}$/.test(book.id) &&
     typeof book.title === "string" &&
-    typeof book.author === "string"
+    book.title.trim().length > 0 &&
+    typeof book.author === "string" &&
+    book.author.trim().length > 0 &&
+    typeof book.category === "string" &&
+    book.category.trim().length > 0 &&
+    typeof book.description === "string" &&
+    book.description.trim().length > 0 &&
+    typeof book.language === "string" &&
+    book.language.trim().length >= 2 &&
+    book.formats &&
+    typeof book.formats === "object" &&
+    ["pdf", "docx", "epub"].some(key => safeResourceUrl(book.formats[key]))
   );
 }
 
@@ -221,21 +243,8 @@ function showBook(id) {
 function openReader(book) {
   const url = safeResourceUrl(book.readerUrl);
   if (!url) return;
-  bookDialog.close();
-  readerTitle.textContent = book.title;
-  readerFrame.src = url;
-  readerDialog.showModal();
+  window.open(url, "_blank", "noopener,noreferrer");
 }
-
-function closeReader() {
-  readerDialog.close();
-  readerFrame.src = "about:blank";
-}
-
-document.getElementById("reader-close").addEventListener("click", closeReader);
-readerDialog.addEventListener("click", event => {
-  if (event.target === readerDialog) closeReader();
-});
 bookDialog.addEventListener("click", event => {
   if (event.target === bookDialog) bookDialog.close();
 });
