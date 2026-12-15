@@ -50,7 +50,7 @@ function safeResourceUrl(value) {
       }
       if (
         rawPath.startsWith("/") ||
-        decodedPath.includes("\\\\") ||
+        decodedPath.includes(String.fromCharCode(92)) ||
         decodedPath.split("/").some(segment => segment === "." || segment === "..")
       ) return "";
     }
