@@ -103,7 +103,7 @@ class CatalogueValidatorTests(unittest.TestCase):
         book["formats"] = {"pdf": "../outside.pdf"}
         result = self.run_catalogue([book])
         self.assertNotEqual(result.returncode, 0)
-        self.assertIn("path escapes repository root", result.stdout)
+        self.assertIn("dot-segment paths are not permitted", result.stdout)
 
     def test_missing_local_asset_is_rejected(self):
         result = self.run_catalogue([approved_book()])
