@@ -45,7 +45,7 @@ Only files intended for public access should be placed in this public repository
 5. Add the matching metadata record to `books.json`.
 6. Run `python scripts/validate_catalog.py` from the repository root.
 7. Review the proposed changes on a review branch.
-8. Merge to `main) only after the Project Owner approves the release.
+8. Merge to `main` only after the Project Owner explicitly approves the exact release.
 9. Configure/enable GitHub Pages only after the Project Owner authorizes deployment; then verify the public site and each download link.
 
 ## Current state
