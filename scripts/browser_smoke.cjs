@@ -86,7 +86,7 @@ const server = http.createServer((req, res) => {
     assert.equal(await page.locator("#book-dialog").evaluate(el => el.open), true);
     assert.match(await page.locator("#book-detail-content").innerText(), /Sách kiểm thử giao diện/);
 
-    const popupPromise = page.waitForEvent("popup");
+    const popupPromise = page.context().waitForEvent("page");
     await page.getByRole("button", { name: "Đọc trực tuyến" }).click();
     const popup = await popupPromise;
     await popup.waitForTimeout(300);
