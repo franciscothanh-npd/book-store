@@ -47,11 +47,15 @@ The Book Store is a static GitHub Pages site. It cannot run the local Python Pub
 
 ## Tests
 
-From the repository root:
+From the Book Store repository root, run:
 ```bash
 python scripts/validate_catalog.py
 python scripts/test_validate_catalog.py
-python tests/test_publishing_engine.py
+node scripts/test_frontend.js
 ```
 
-The first two commands validate the catalogue and its publication gates. The Publishing Engine test suite requires the dependencies in the engine's `requirements.txt` and tests the local build and file-integrity safeguards.
+To test the Publishing Engine, extract its ZIP, open a terminal in the extracted engine folder, install its dependencies, then run:
+```bash
+python tests/test_publishing_engine.py
+```
+The engine suite checks output generation, DOCX/PDF/EPUB integrity, hash reporting, publication-state defaults and overwrite protection.
