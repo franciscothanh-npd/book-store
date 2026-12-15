@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI BOOK CREATOR ULTIMATE – Thư viện sách trực tuyến về tri thức, đức tin và sự khôn ngoan.">
+  <meta name="theme-color" content="#102a43">
+  <title>AI BOOK CREATOR ULTIMATE | Digital Book Store</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="AI Book Creator Ultimate – Trang chủ">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-copy"><strong>AI BOOK CREATOR</strong><small>ULTIMATE · DIGITAL LIBRARY</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#library">Thư viện</a>
+        <a href="#categories">Danh mục</a>
+        <a href="#about">Giới thiệu</a>
+      </nav>
+      <a class="header-link" href="#library">Khám phá sách <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span></span> KNOWLEDGE · FAITH · WISDOM</p>
+        <h1>Mở rộng tri thức.<br><em>Nuôi dưỡng chiều sâu.</em></h1>
+        <p class="hero-lead">Một không gian đọc sách số được xây dựng để kết nối tri thức, đức tin, tư duy và giá trị sống.</p>
+        <a class="button button-light" href="#library">Khám phá thư viện <span aria-hidden="true">↓</span></a>
+        <div class="hero-note"><span class="note-line"></span><span>Đọc để hiểu sâu hơn. Học để sống tốt hơn.</span></div>
+      </div>
+      <div class="hero-ornament" aria-hidden="true"><span>BOOKS</span><span>IDEAS</span><span>INSIGHT</span></div>
+    </section>
+
+    <section class="library-section section" id="library">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow eyebrow-dark">THE DIGITAL LIBRARY</p><h2>Thư viện sách</h2><p class="section-lead">Tìm kiếm và khám phá những tác phẩm đã được phê duyệt công bố.</p></div>
+          <div class="library-count"><strong id="book-count">0</strong><span>tác phẩm<br>được công bố</span></div>
+        </div>
+
+        <div class="library-tools">
+          <label class="search-box" for="book-search"><span aria-hidden="true">⌕</span><input id="book-search" type="search" placeholder="Tìm theo tên sách, tác giả hoặc chủ đề..." autocomplete="off"><kbd>⌕</kbd></label>
+          <label class="sort-box" for="book-sort"><span>Sắp xếp</span><select id="book-sort"><option value="newest">Mới cập nhật</option><option value="title">Tên sách A–Z</option><option value="author">Tác giả A–Z</option></select></label>
+        </div>
+
+        <div id="categories" class="category-filters" aria-label="Lọc theo danh mục">
+          <button class="filter-chip is-active" data-category="all" type="button">Tất cả</button>
+        </div>
+
+        <div id="books-grid" class="books-grid" aria-live="polite"></div>
+        <div id="empty-state" class="empty-state" hidden>
+          <div class="empty-icon" aria-hidden="true">✦</div>
+          <h3>Thư viện đang được xây dựng</h3>
+          <p>Những tác phẩm sẽ xuất hiện tại đây sau khi hoàn tất biên tập, kiểm tra quyền và được tác giả phê duyệt công bố.</p>
+        </div>
+        <p id="load-error" class="load-error" hidden>Chưa thể tải danh mục sách. Vui lòng tải lại trang sau.</p>
+      </div>
+    </section>
+
+    <section class="principles-section section" id="about">
+      <div class="container principles-grid">
+        <div><p class="eyebrow eyebrow-dark">OUR PURPOSE</p><h2>Tri thức có chiều sâu.<br><em>Giá trị có nền tảng.</em></h2></div>
+        <div class="principle-copy">
+          <p>AI BOOK CREATOR ULTIMATE là hệ sinh thái hỗ trợ nghiên cứu, sáng tác, phản biện, biên tập và xuất bản sách đa thể loại.</p>
+          <p>Thư viện trực tuyến chỉ giới thiệu những tác phẩm đã được kiểm soát chất lượng, quyền sử dụng và phê duyệt công bố. Nội dung bản thảo nội bộ không được tự động đưa lên website.</p>
+          <a class="text-link" href="#library">Quay lại thư viện <span aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>AI BOOK CREATOR ULTIMATE</strong><p>Knowledge, Faith &amp; Wisdom</p></div>
+      <div class="footer-meta"><span>© <span id="year"></span> · Digital Book Store</span><span>Chỉ công bố nội dung đã được phê duyệt.</span></div>
+    </div>
+  </footer>
+
+  <dialog id="book-dialog" class="book-dialog">
+    <form method="dialog"><button class="dialog-close" aria-label="Đóng">×</button></form>
+    <div id="book-detail-content"></div>
+  </dialog>
+
+  <dialog id="reader-dialog" class="reader-dialog">
+    <div class="reader-bar"><strong id="reader-title">Đọc sách</strong><button id="reader-close" class="dialog-close" aria-label="Đóng trình đọc">×</button></div>
+    <iframe id="reader-frame" title="Nội dung sách" src="about:blank"></iframe>
+  </dialog>
+</body>
+</html>
