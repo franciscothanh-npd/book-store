@@ -40,6 +40,20 @@ function safeResourceUrl(value) {
     if (hasExplicitScheme && parsed.protocol !== "https:") return "";
     if (!sameOrigin && parsed.protocol !== "https:") return "";
     if (parsed.username || parsed.password) return "";
+    if (!hasExplicitScheme) {
+      const rawPath = raw.split(/[?#]/, 1)[0];
+      let decodedPath;
+      try {
+        decodedPath = decodeURIComponent(rawPath);
+      } catch {
+        return "";
+      }
+      if (
+        rawPath.startsWith("/") ||
+        decodedPath.includes("\\\\") ||
+        decodedPath.split("/").some(segment => segment === "." || segment === "..")
+      ) return "";
+    }
     return raw;
   } catch {
     return "";
