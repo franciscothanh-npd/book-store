@@ -41,7 +41,7 @@ The build report is a technical provenance record. It does not certify factual a
 4. Complete the Rights Register and all domain-specific reviews.
 5. Obtain the Project Owner's explicit approval for the exact version, formats, rights scope and public release.
 6. Copy only approved public files into `books/BOOK-XXX/`; do not copy internal QA reports, `BUILD_REPORT.json`, private manuscripts, Rights Register or personal data.
-7. Complete `templates/book.json` with actual approved metadata, update `books.json`, and record approval date and a substantive public rights note.
+7. Complete `templates/book.json` with actual approved metadata, update `books.json`, and record approval date and a substantive public rights note. Omit optional `cover` and `readerUrl` fields when unavailable; if present, use a non-empty valid resource path or HTTPS URL. The draft template omits `readerUrl` by default; remove the example cover path if no approved cover is supplied.
 8. Run `python scripts/validate_catalog.py`, review the proposed changes on a branch and wait for CI to pass.
 9. Merge to `main` and enable GitHub Pages only after separate explicit Owner authorization for the exact website release and public deployment.
 10. Verify the live website, book detail, reader behavior and every public download link after deployment.
