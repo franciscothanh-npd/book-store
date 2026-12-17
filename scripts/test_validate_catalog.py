@@ -24,7 +24,6 @@ def approved_book():
         "updatedAt": "2026-12-15",
         "tags": ["test"],
         "cover": "books/BOOK-001/cover.png",
-        "readerUrl": "",
         "formats": {"pdf": "books/BOOK-001/book.pdf"},
         "visibility": "PUBLIC",
         "approved": True,
@@ -67,6 +66,45 @@ class CatalogueValidatorTests(unittest.TestCase):
         result = self.run_catalogue([approved_book()], assets)
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         self.assertIn("PASS (1 public books)", result.stdout)
+
+    def test_optional_resource_fields_may_be_omitted(self):
+        book = approved_book()
+        del book["cover"]
+        result = self.run_catalogue([book], {"books/BOOK-001/book.pdf": b"x"})
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    def test_present_optional_resources_must_not_be_blank_or_non_string(self):
+        assets = {"books/BOOK-001/book.pdf": b"x", "books/BOOK-001/cover.png": b"x"}
+        for field in ("cover", "readerUrl"):
+            for value in ("", "   ", None, False, 0, []):
+                with self.subTest(field=field, value=value):
+                    book = approved_book()
+                    book[field] = value
+                    result = self.run_catalogue([book], assets)
+                    self.assertNotEqual(result.returncode, 0)
+                    self.assertIn(f".{field}: missing URL/path", result.stdout)
+
+    def test_valid_optional_reader_url_is_accepted(self):
+        book = approved_book()
+        book["readerUrl"] = "books/BOOK-001/book.pdf"
+        result = self.run_catalogue([book], {
+            "books/BOOK-001/book.pdf": b"x", "books/BOOK-001/cover.png": b"x"
+        })
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    def test_draft_template_preserves_schema_optional_resource_contract(self):
+        template = json.loads((SOURCE_ROOT / "templates" / "book.json").read_text(encoding="utf-8"))
+        schema = json.loads((SOURCE_ROOT / "book.schema.json").read_text(encoding="utf-8"))
+        for field in ("cover", "readerUrl"):
+            with self.subTest(field=field):
+                self.assertNotIn(field, schema["required"])
+                self.assertEqual(schema["properties"][field]["minLength"], 1)
+                if field in template:
+                    self.assertIsInstance(template[field], str)
+                    self.assertTrue(template[field].strip())
+        self.assertEqual(template["visibility"], "DRAFT")
+        for flag in ("approved", "ownerApproved", "rightsChecked"):
+            self.assertIs(template[flag], False)
 
     def test_draft_book_is_rejected(self):
         book = approved_book()
