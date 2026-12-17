@@ -10,7 +10,6 @@
   "updatedAt": "YYYY-MM-DD",
   "tags": [],
   "cover": "books/BOOK-001/cover.png",
-  "readerUrl": "",
   "formats": {
     "pdf": "books/BOOK-001/book.pdf",
     "docx": "books/BOOK-001/book.docx",
