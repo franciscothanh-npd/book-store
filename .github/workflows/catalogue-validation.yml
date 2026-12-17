@@ -36,6 +36,8 @@ jobs:
           if-no-files-found: ignore
       - name: Test frontend publication gates and URL safety
         run: node scripts/test_frontend.js
+      - name: Run private release candidate inventory regression tests
+        run: python scripts/test_inspect_release_candidate.py
       - name: Run catalogue validator regression tests
         run: python scripts/test_validate_catalog.py
       - name: Validate current public catalogue
