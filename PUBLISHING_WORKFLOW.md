@@ -7,7 +7,7 @@ The website must list only books that have:
 1. Completed manuscript editing and factual/domain review appropriate to the book.
 2. Passed production QA for each supplied format.
 3. Completed copyright, licensing and image/font rights checks.
-4. Received explicit Project Owner approval for public release.
+4. Received explicit Project Owner approval for the exact public release.
 
 No draft, internal manuscript, private review report or unapproved cover may be added to the public catalogue.
 
@@ -26,7 +26,7 @@ books/
 
 Only assets intended for public access belong in this repository. The following remain private in Google Drive and must not be committed here:
 - source manuscript versions and working drafts;
-- BUILD_REPORT.json and SHA-256 build evidence;
+- `BUILD_REPORT.json` and SHA-256 build evidence;
 - internal QA reports, screenshots, defect logs and test records;
 - Rights Register, contracts, permission emails and legal notes;
 - private research notes, source files and personal data.
@@ -55,9 +55,11 @@ A public-facing description or release note may be included only after it is app
 8. Merge to `main` only after the Project Owner explicitly approves the exact website release.
 9. Configure/enable GitHub Pages only after separate explicit Owner authorization for public deployment; then verify the public site and every download link.
 
-## Current state
-- Catalogue is intentionally empty.
-- No book has been approved for public listing in this repository.
-- The implementation branch is for review; it is not the production website.
-- GitHub Pages is not enabled.
-- No merge or public deployment is authorized by this document.
+## Current verified state – 17 December 2026
+- The authoritative website implementation is already merged into the repository's `main` branch (baseline commit `6589cef05b7c5e4c237fa8ab8ed0f331957b30bd`). The main branch is the source of record; review branches are for proposed changes, not the live website.
+- The public catalogue `books.json` is intentionally empty (`[]`). No real book is approved for public listing.
+- The repository is public. Never commit private manuscripts, internal QA, rights records, credentials or unapproved assets.
+- The latest project checkpoint records a successful CI/browser QA run and 14/14 catalogue-validator regression tests. This is implementation QA, not proof of a live public deployment.
+- GitHub Pages has not been independently verified as enabled or live in the latest project checkpoint. The expected URL is `https://franciscothanh-npd.github.io/book-store/`; do not call it live until it has been opened and checked.
+- Publishing Engine v1.0.6 is the current private Drive baseline. Its isolated Linux test suite passed 17/17; Windows installation and independent reader QA remain open.
+- No public deployment or real-book release is authorized by this document. Obtain separate explicit Project Owner authorization before either action.
