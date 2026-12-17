@@ -108,7 +108,8 @@ def main():
                 check_resource(value, f"{label}.formats.{fmt}", errors)
 
         for field in ("cover", "readerUrl"):
-            if book.get(field):
+            # Optional URL fields must be omitted when unavailable, not empty/null.
+            if field in book:
                 check_resource(book[field], f"{label}.{field}", errors)
 
     if errors:
