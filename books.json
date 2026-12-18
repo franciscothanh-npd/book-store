@@ -1,2 +1,33 @@
 [
+  {
+    "title": "AI – Đối tác tư duy",
+    "subtitle": "Từ câu hỏi đúng đến quyết định sáng suốt",
+    "author": "AI Francis Thành",
+    "category": "Công nghệ AI và phát triển năng lực tư duy",
+    "language": "vi",
+    "tags": [
+      "AI",
+      "tư duy phản biện",
+      "kiểm chứng thông tin",
+      "ra quyết định",
+      "quản trị công việc"
+    ],
+    "id": "BOOK-001",
+    "description": "Qua tình huống nhóm họp giả lập xuyên suốt, sáu chương trình bày cách đặt câu hỏi rõ ràng, kiểm chứng nguồn, so sánh phương án, chuyển quyết định thành hành động và hình thành thói quen tự chủ. Có sáu biểu mẫu thực hành. Không hứa hẹn hiệu quả tự động và không thay thế thẩm định chuyên môn.",
+    "year": 2026,
+    "updatedAt": "2026-12-18",
+    "visibility": "PUBLIC",
+    "approved": true,
+    "ownerApproved": true,
+    "rightsChecked": true,
+    "approvalDate": "2026-12-18",
+    "rightsNote": "Chủ dự án xác nhận quyền phân phối và đồng ý cho đọc và tải toàn bộ sách trên website ngày 18/12/2026. Không mặc nhiên cấp quyền tái xuất bản.",
+    "cover": "books/BOOK-001/assets/cover.jpg",
+    "readerUrl": "books/BOOK-001/index.html",
+    "formats": {
+      "pdf": "books/BOOK-001/assets/AI_DOI_TAC_TU_DUY_v1.1.pdf",
+      "docx": "books/BOOK-001/assets/AI_DOI_TAC_TU_DUY_v1.1.docx",
+      "epub": "books/BOOK-001/assets/AI_DOI_TAC_TU_DUY_v1.1.epub"
+    }
+  }
 ]
