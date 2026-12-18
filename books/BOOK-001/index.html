@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>AI – Đối tác tư duy | Book Store</title><style>:root{--ink:#102a39;--muted:#50646c;--paper:#fffefa;--bg:#f3f4ef;--line:#dce2dc;--green:#256452;--mint:#e4efea;--read-size:1.13rem;color-scheme:light;scroll-behavior:smooth}*{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit}button,input{font:inherit}button,a,input,summary{touch-action:manipulation}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #b98b44;outline-offset:3px}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:8px;background:white;padding:8px;z-index:20}.site-header{background:var(--paper);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 0}.brand{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:1.1px;line-height:1.3;text-decoration:none}.brand small{display:block;letter-spacing:0;font-size:12px;font-weight:500;color:var(--muted);margin-top:3px}.mark{background:var(--ink);color:#e6efeb;font-size:19px;font-family:Georgia,serif;display:grid;place-items:center;width:43px;height:43px;border-radius:5px}.nav nav{display:flex;gap:24px}.nav nav a{text-decoration:none;font-size:14px;font-weight:600}.nav nav a:hover{text-decoration:underline}.private{font-size:12px;border:1px solid #c5d9cd;color:var(--green);background:var(--mint);padding:5px 11px;border-radius:30px;white-space:nowrap}.hero{display:grid;grid-template-columns:340px 1fr;gap:70px;align-items:center;padding:58px 0 50px}.cover-zone{background:#e1e9e2;display:grid;place-items:center;padding:28px;min-height:420px;border-radius:8px}.cover{width:100%;max-width:272px;display:block;box-shadow:8px 12px 25px #102a3938;border-radius:2px}.hero-copy{max-width:720px}.category{font-weight:750;color:var(--green);font-size:12px;letter-spacing:.9px}.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.3rem,5vw,4.4rem);font-weight:700;line-height:1.1;margin:14px 0 7px;letter-spacing:-1.4px}.subtitle{font-family:Georgia,serif;font-size:clamp(1.1rem,2.4vw,1.65rem);color:var(--green);margin:0 0 24px}.lead{max-width:64ch;color:#34474d;font-size:1.06rem;margin:0 0 24px}.facts{display:flex;gap:24px;margin:20px 0 25px;flex-wrap:wrap}.facts div{border-left:2px solid #afc4b7;padding-left:12px;display:flex;flex-direction:column}.facts strong{font:700 1.6rem/1.1 Georgia,serif}.facts span{font-size:13px;color:var(--muted);margin-top:5px}.actions{display:flex;gap:12px;flex-wrap:wrap}.primary,.secondary{display:inline-flex;align-items:center;justify-content:center;gap:25px;text-decoration:none;font-weight:700;border-radius:5px;padding:12px 20px}.primary{background:var(--ink);color:white}.secondary{border:1px solid #a6b8ad;background:var(--paper)}.primary:hover{background:#244959}.secondary:hover{background:var(--mint)}.edition,.fine{color:var(--muted);font-size:12px;margin-top:13px}.details{display:grid;grid-template-columns:1.15fr .85fr;gap:54px;border-top:1px solid var(--line);padding:37px 0 36px}.details h2,.contents h2,.reader-header h2{font:700 1.75rem/1.25 Georgia,serif;margin:0 0 17px}.details p{margin-top:0}.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{background:var(--mint);color:#2a594c;border-radius:4px;padding:4px 9px;font-size:12px}.downloads{display:grid;gap:9px}.download{display:flex;align-items:center;gap:12px;border:1px solid var(--line);background:var(--paper);border-radius:5px;padding:11px 14px;text-decoration:none}.download:hover{border-color:var(--green)}.file-icon{width:48px;height:42px;display:grid;place-items:center;font-size:10px;letter-spacing:.3px;font-weight:800;color:var(--green);background:var(--mint);border-radius:4px}.download strong{display:block;font-size:14px}.download small{display:block;font-size:12px;color:var(--muted)}.arrow{margin-left:auto;font-size:22px;color:var(--green)}.contents{border-top:1px solid var(--line);padding:32px 0 45px}.toc-list{list-style:none;columns:2;column-gap:56px;padding:0;margin:0}.toc-list li{break-inside:avoid;border-bottom:1px solid var(--line);padding:8px 0;font-size:14px}.toc-list a,.reader-toc a{text-decoration:none;display:block}.toc-list a:hover,.reader-toc a:hover{text-decoration:underline;color:var(--green)}.toc-list .part,.reader-toc .part{font-weight:800;color:var(--green)}.toc-list .chapter,.toc-list .sub,.reader-toc .chapter,.reader-toc .sub{padding-left:12px}.reader{background:#e9eee8;padding:32px 0 60px;border-top:1px solid var(--line)}.reader-header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}.reader-header h2{margin-bottom:2px}.reader-header p{font-size:13px;color:var(--muted);margin:0}.toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.toolbar button{background:var(--paper);border:1px solid #b8c9be;border-radius:4px;padding:7px 10px;cursor:pointer;color:var(--ink)}.toolbar button:hover{background:var(--mint)}.toolbar output{font-size:12px;min-width:42px;text-align:center}.reader-layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:25px;align-items:start}.reader-nav{position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto;background:var(--paper);padding:16px;border:1px solid var(--line);border-radius:6px}.reader-nav summary{font-weight:750;cursor:pointer;margin-bottom:14px}.reader-nav label{font-size:13px;font-weight:600;display:block}.reader-nav input{width:100%;padding:8px 10px;border:1px solid #b8c9be;border-radius:4px;margin:5px 0}.reader-toc{list-style:none;padding:0;margin:0}.reader-toc li{font-size:12px;border-bottom:1px solid var(--line);padding:7px 0}.reader-toc li[hidden]{display:none}.reader-toc a[aria-current="location"]{font-weight:700;color:var(--green);text-decoration:underline}.back{font-size:13px;display:inline-block;margin-top:15px}.reader-paper{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:clamp(22px,4.2vw,65px);font:var(--read-size)/1.7 Georgia,"Times New Roman",serif;overflow-wrap:break-word}.book-chapter{scroll-margin-top:20px;border-bottom:1px solid var(--line);padding:20px 0 32px}.book-chapter:last-child{border-bottom:0}.book-chapter h1,.book-chapter h2,.book-chapter h3{font-family:system-ui,sans-serif;line-height:1.35;color:var(--ink)}.book-chapter h1{font-size:1.65em}.book-chapter h2{font-size:1.35em}.book-chapter h3{font-size:1.12em;color:var(--green);margin-top:1.5em}.book-chapter p{margin:1em 0}.book-chapter ul,.book-chapter ol{padding-left:1.4em}.book-chapter blockquote{border-left:3px solid #a5c5b5;padding-left:1em;margin:1em 0;color:#3e5950}.book-chapter a{color:var(--green);overflow-wrap:anywhere}.table-scroll{overflow-x:auto;margin:1.2em 0;max-width:100%}.table-scroll table{width:100%;border-collapse:collapse;font-size:.83em;min-width:470px}.table-scroll td,.table-scroll th{padding:10px;border:1px solid #ccd8d0;vertical-align:top;text-align:left}.table-scroll th{background:var(--mint)}footer{background:var(--ink);color:#f3f2e8;padding:26px 0;font-size:13px}footer p{color:#d1e1d7;margin:5px 0 8px}footer a{color:#e9f1eb}@media(max-width:850px){.hero{grid-template-columns:240px minmax(0,1fr);gap:30px;padding:30px 0}.cover-zone{min-height:0;padding:18px}.details{gap:24px}.reader-layout{grid-template-columns:210px minmax(0,1fr);gap:14px}}@media(max-width:600px){.wrap{width:calc(100% - 28px)}.nav{gap:8px;flex-wrap:wrap}.nav nav{order:3;width:100%;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px;gap:12px}.nav nav a{font-size:13px}.hero{grid-template-columns:1fr;gap:22px;padding:24px 0 30px}.cover-zone{padding:20px}.cover{max-width:215px}.hero h1{font-size:2.75rem}.facts{gap:18px}.details{grid-template-columns:1fr;gap:24px;padding:25px 0}.toc-list{columns:1}.reader-header{align-items:flex-start;flex-direction:column}.reader-layout{grid-template-columns:1fr}.reader-nav{position:static;max-height:none}.reader-nav details[open] .reader-toc{max-height:275px;overflow:auto}.reader-paper{padding:20px 17px}.book-chapter{padding:10px 0 23px}.book-chapter h1{font-size:1.45em}.book-chapter h2{font-size:1.25em}.actions .primary,.actions .secondary{flex:1;gap:12px;padding:11px 13px}.toolbar button{min-height:39px}}@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+</style></head>
+<body><a class="skip" href="#main">Đến nội dung chính</a>
+<header class="site-header"><div class="wrap nav"><a href="#top" class="brand"><span class="mark" aria-hidden="true">AI</span><span>BOOK CREATOR<small>Thư viện sách</small></span></a><nav aria-label="Điều hướng chính"><a href="#intro">Giới thiệu</a><a href="#toc">Mục lục</a><a href="#reader">Đọc sách</a></nav><a href="../../index.html">Thư viện</a></div></header>
+<main id="main"><div id="top" class="wrap">
+<section class="hero" id="intro"><div class="cover-zone"><img class="cover" src="assets/cover.jpg" alt="Bìa sách AI – Đối tác tư duy"></div>
+<div class="hero-copy"><div class="category">CÔNG NGHỆ AI &amp; TƯ DUY</div><h1>AI – Đối tác tư duy</h1><p class="subtitle">Từ câu hỏi đúng đến quyết định sáng suốt</p><p class="lead">Sách thực hành giúp người đọc sử dụng AI như đối tác tư duy: định vấn đề, xây giả thuyết, đối thoại, kiểm chứng, quyết định và học lại.</p>
+<div class="facts"><div><strong>6</strong><span>chương</span></div><div><strong>32</strong><span>trang PDF</span></div><div><strong>6</strong><span>biểu mẫu</span></div></div>
+<div class="actions"><a class="primary" href="#ch002">Bắt đầu đọc <span aria-hidden="true">→</span></a><a class="secondary" href="#downloads">Tải sách</a></div><p class="edition">Ấn bản 1.1 · Tiếng Việt · AI Francis Thành</p></div></section>
+<section class="details" aria-label="Thông tin sách"><div><h2>Về cuốn sách</h2><p>Qua tình huống nhóm họp giả lập xuyên suốt, sáu chương trình bày cách đặt câu hỏi rõ ràng, kiểm chứng nguồn, so sánh phương án, chuyển quyết định thành hành động và hình thành thói quen tự chủ. Có sáu biểu mẫu thực hành. Không hứa hẹn hiệu quả tự động và không thay thế thẩm định chuyên môn.</p><div class="tags"><span>AI</span><span>tư duy phản biện</span><span>kiểm chứng thông tin</span><span>ra quyết định</span><span>quản trị công việc</span></div></div><div id="downloads"><h2>Tải toàn bộ sách</h2><div class="downloads"><a class="download" download="AI_DOI_TAC_TU_DUY_v1.1.pdf" href="assets/AI_DOI_TAC_TU_DUY_v1.1.pdf"><span class="file-icon">PDF</span><span><strong>PDF</strong><small>Bố cục cố định · 32 trang · 0.55 MB</small></span><span class="arrow" aria-hidden="true">↓</span></a><a class="download" download="AI_DOI_TAC_TU_DUY_v1.1.epub" href="assets/AI_DOI_TAC_TU_DUY_v1.1.epub"><span class="file-icon">EPUB</span><span><strong>EPUB</strong><small>Đọc sách điện tử · v1.1 · 1.42 MB</small></span><span class="arrow" aria-hidden="true">↓</span></a><a class="download" download="AI_DOI_TAC_TU_DUY_v1.1.docx" href="assets/AI_DOI_TAC_TU_DUY_v1.1.docx"><span class="file-icon">DOCX</span><span><strong>DOCX</strong><small>Bản chỉnh sửa · v1.1 · 0.35 MB</small></span><span class="arrow" aria-hidden="true">↓</span></a></div><p class="fine">Đọc và tải miễn phí; không mặc nhiên cấp quyền tái xuất bản.</p></div></section>
+<section id="toc" class="contents"><h2>Mục lục</h2><ol class="toc-list"><li class="section" data-title="Thông tin ấn bản"><a href="#ch001">Thông tin ấn bản</a></li><li class="section" data-title="Lời dẫn"><a href="#ch002">Lời dẫn</a></li><li class="part" data-title="PHẦN I. HIỂU ĐÚNG CÔNG CỤ"><a href="#ch003">PHẦN I. HIỂU ĐÚNG CÔNG CỤ</a></li><li class="chapter" data-title="Chương 1. AI có thể giúp gì, và không thể thay thế điều gì?"><a href="#ch004">Chương 1. AI có thể giúp gì, và không thể thay thế điều gì?</a></li><li class="chapter" data-title="Chương 2. Từ câu hỏi mơ hồ đến vấn đề rõ ràng"><a href="#ch005">Chương 2. Từ câu hỏi mơ hồ đến vấn đề rõ ràng</a></li><li class="part" data-title="PHẦN II. THỰC HÀNH TƯ DUY CÓ KIỂM CHỨNG"><a href="#ch006">PHẦN II. THỰC HÀNH TƯ DUY CÓ KIỂM CHỨNG</a></li><li class="chapter" data-title="Chương 3. Từ thông tin đến bằng chứng"><a href="#ch007">Chương 3. Từ thông tin đến bằng chứng</a></li><li class="chapter" data-title="Chương 4. Từ lập luận đến lựa chọn"><a href="#ch008">Chương 4. Từ lập luận đến lựa chọn</a></li><li class="part" data-title="PHẦN III. CHUYỂN HIỂU BIẾT THÀNH HÀNH ĐỘNG"><a href="#ch009">PHẦN III. CHUYỂN HIỂU BIẾT THÀNH HÀNH ĐỘNG</a></li><li class="chapter" data-title="Chương 5. Từ quyết định đến kế hoạch"><a href="#ch010">Chương 5. Từ quyết định đến kế hoạch</a></li><li class="chapter" data-title="Chương 6. Xây dựng thói quen hợp tác với AI mà không phụ thuộc"><a href="#ch011">Chương 6. Xây dựng thói quen hợp tác với AI mà không phụ thuộc</a></li><li class="section" data-title="Kết luận. Giữ quyền phán đoán của mình"><a href="#ch012">Kết luận. Giữ quyền phán đoán của mình</a></li><li class="section" data-title="Phụ lục. Sáu biểu mẫu thực hành"><a href="#ch013">Phụ lục. Sáu biểu mẫu thực hành</a></li><li class="sub" data-title="Mẫu 1. Phiếu định vấn đề"><a href="#ch014">Mẫu 1. Phiếu định vấn đề</a></li><li class="sub" data-title="Mẫu 2. Sổ kiểm chứng"><a href="#ch015">Mẫu 2. Sổ kiểm chứng</a></li><li class="sub" data-title="Mẫu 3. Ma trận lựa chọn"><a href="#ch016">Mẫu 3. Ma trận lựa chọn</a></li><li class="sub" data-title="Mẫu 4. Bản ghi quyết định"><a href="#ch017">Mẫu 4. Bản ghi quyết định</a></li><li class="sub" data-title="Mẫu 5. Kế hoạch thử"><a href="#ch018">Mẫu 5. Kế hoạch thử</a></li><li class="sub" data-title="Mẫu 6. Phản ánh cuối tuần"><a href="#ch019">Mẫu 6. Phản ánh cuối tuần</a></li><li class="section" data-title="Tài liệu tham khảo"><a href="#ch020">Tài liệu tham khảo</a></li></ol></section>
+</div>
+<section class="reader" id="reader" aria-label="Trình đọc sách"><div class="wrap reader-header"><div><h2>Đọc sách</h2><p>Toàn bộ nội dung ấn bản EPUB v1.1</p></div><div class="toolbar" aria-label="Cỡ chữ"><button type="button" data-size="-1" aria-label="Giảm cỡ chữ">A−</button><output id="font-size" aria-live="polite">100%</output><button type="button" data-size="1" aria-label="Tăng cỡ chữ">A+</button><button type="button" id="reset-size">Mặc định</button></div></div>
+<div class="wrap reader-layout"><aside class="reader-nav"><details open><summary>Mục lục đọc</summary><label for="chapter-search">Tìm chương</label><input id="chapter-search" type="search" placeholder="Tên chương, biểu mẫu…"><p class="fine" id="search-count" aria-live="polite"></p><ol class="reader-toc"><li class="section" data-title="Thông tin ấn bản"><a href="#ch001">Thông tin ấn bản</a></li><li class="section" data-title="Lời dẫn"><a href="#ch002">Lời dẫn</a></li><li class="part" data-title="PHẦN I. HIỂU ĐÚNG CÔNG CỤ"><a href="#ch003">PHẦN I. HIỂU ĐÚNG CÔNG CỤ</a></li><li class="chapter" data-title="Chương 1. AI có thể giúp gì, và không thể thay thế điều gì?"><a href="#ch004">Chương 1. AI có thể giúp gì, và không thể thay thế điều gì?</a></li><li class="chapter" data-title="Chương 2. Từ câu hỏi mơ hồ đến vấn đề rõ ràng"><a href="#ch005">Chương 2. Từ câu hỏi mơ hồ đến vấn đề rõ ràng</a></li><li class="part" data-title="PHẦN II. THỰC HÀNH TƯ DUY CÓ KIỂM CHỨNG"><a href="#ch006">PHẦN II. THỰC HÀNH TƯ DUY CÓ KIỂM CHỨNG</a></li><li class="chapter" data-title="Chương 3. Từ thông tin đến bằng chứng"><a href="#ch007">Chương 3. Từ thông tin đến bằng chứng</a></li><li class="chapter" data-title="Chương 4. Từ lập luận đến lựa chọn"><a href="#ch008">Chương 4. Từ lập luận đến lựa chọn</a></li><li class="part" data-title="PHẦN III. CHUYỂN HIỂU BIẾT THÀNH HÀNH ĐỘNG"><a href="#ch009">PHẦN III. CHUYỂN HIỂU BIẾT THÀNH HÀNH ĐỘNG</a></li><li class="chapter" data-title="Chương 5. Từ quyết định đến kế hoạch"><a href="#ch010">Chương 5. Từ quyết định đến kế hoạch</a></li><li class="chapter" data-title="Chương 6. Xây dựng thói quen hợp tác với AI mà không phụ thuộc"><a href="#ch011">Chương 6. Xây dựng thói quen hợp tác với AI mà không phụ thuộc</a></li><li class="section" data-title="Kết luận. Giữ quyền phán đoán của mình"><a href="#ch012">Kết luận. Giữ quyền phán đoán của mình</a></li><li class="section" data-title="Phụ lục. Sáu biểu mẫu thực hành"><a href="#ch013">Phụ lục. Sáu biểu mẫu thực hành</a></li><li class="sub" data-title="Mẫu 1. Phiếu định vấn đề"><a href="#ch014">Mẫu 1. Phiếu định vấn đề</a></li><li class="sub" data-title="Mẫu 2. Sổ kiểm chứng"><a href="#ch015">Mẫu 2. Sổ kiểm chứng</a></li><li class="sub" data-title="Mẫu 3. Ma trận lựa chọn"><a href="#ch016">Mẫu 3. Ma trận lựa chọn</a></li><li class="sub" data-title="Mẫu 4. Bản ghi quyết định"><a href="#ch017">Mẫu 4. Bản ghi quyết định</a></li><li class="sub" data-title="Mẫu 5. Kế hoạch thử"><a href="#ch018">Mẫu 5. Kế hoạch thử</a></li><li class="sub" data-title="Mẫu 6. Phản ánh cuối tuần"><a href="#ch019">Mẫu 6. Phản ánh cuối tuần</a></li><li class="section" data-title="Tài liệu tham khảo"><a href="#ch020">Tài liệu tham khảo</a></li></ol></details><a href="#top" class="back">↑ Về đầu trang</a></aside><div class="reader-paper" id="book-text"><article class="book-chapter section" id="ch001" aria-label="Thông tin ấn bản"><section id="src-thông-tin-ấn-bản">
+<h1>Thông tin ấn bản</h1>
+<p>Phiên bản 1.1, tháng 12 năm 2026. Tác giả/bút danh: AI Francis Thành. Ấn bản đọc trực tuyến, được phép đọc và tải trên website. Không mặc nhiên cấp quyền tái xuất bản.</p>
+</section>
+</article><article class="book-chapter section" id="ch002" aria-label="Lời dẫn"><section id="src-lời-dẫn">
+<h1>Lời dẫn</h1>
+<p>Bạn đã bao giờ đọc một câu trả lời của AI, thấy nó rất hợp lý, rồi nhận ra nó không giải quyết điều mình thực sự quan tâm?</p>
+<p>Hãy hình dung một người quản lý có tám thành viên trong nhóm. Cuộc họp hàng tuần chiếm khoảng một tiếng rưỡi, nhưng các quyết định thường phải được nhắc lại sau đó. Anh muốn cải thiện cách làm việc và hỏi AI: “Làm sao để tổ chức cuộc họp hiệu quả hơn?”. Công cụ lập tức đưa ra một danh sách: đặt chương trình họp, giới hạn thời gian phát biểu, sử dụng phần mềm ghi chú, phân công người chịu trách nhiệm. Không có gì rõ ràng là sai. Nhưng nếu nguyên nhân chính là nhóm chưa thống nhất quyền ra quyết định, một chương trình họp đẹp hơn chưa chắc giúp ích nhiều.</p>
+<p>Tình huống trên, cũng như những số liệu về nhóm trong cuốn sách này, là giả lập. Nó phản ánh một câu hỏi mà chúng ta có thể gặp trong nhiều công việc: làm thế nào dùng một công cụ có khả năng sinh câu trả lời rất nhanh mà vẫn hiểu được vấn đề bằng năng lực của mình?</p>
+<p>Cuốn sách không dạy bạn một bộ câu lệnh thần kỳ. Nó cũng không yêu cầu bạn thành thạo lập trình hay hiểu toàn bộ cơ chế của AI. Thay vào đó, chúng ta sẽ học một phương pháp thực hành gồm năm bước:</p>
+<ol>
+<li>Định vấn đề: xác định điều cần giải quyết và tiêu chí thành công.</li>
+<li>Tự lập giả thuyết: ghi nhận cách hiểu ban đầu, điều đã biết và điều chưa biết.</li>
+<li>Đối thoại: dùng AI mở rộng góc nhìn và thử thách lập luận.</li>
+<li>Kiểm chứng: đối chiếu dữ kiện, nguồn, phép tính và giả định.</li>
+<li>Quyết định và học lại: lựa chọn, hành động, quan sát hệ quả và điều chỉnh.</li>
+</ol>
+<p>Đây là khung tổng hợp của cuốn sách, không phải phương pháp đã được chứng minh độc lập bằng thực nghiệm. Bạn có thể rút gọn hoặc mở rộng tùy công việc và mức độ rủi ro. Trước khi đọc tiếp, hãy chọn một quyết định gần đây của mình: điều gì đã khiến bạn lựa chọn như vậy? Bạn có thể nêu một giả định mà bạn chưa kiểm tra không?</p>
+<p>Nếu có, hãy giữ câu hỏi đó bên cạnh. Mỗi chương sẽ trao cho bạn một cách làm cụ thể để quay lại xem xét nó. Giá trị cuối cùng không nằm ở số lần bạn sử dụng AI, mà ở khả năng giải thích một cách có căn cứ mình đang làm gì, vì sao và khi nào cần thay đổi.</p>
+</section>
+</article><article class="book-chapter part" id="ch003" aria-label="PHẦN I. HIỂU ĐÚNG CÔNG CỤ"><section id="src-phần-i.-hiểu-đúng-công-cụ">
+<h1>PHẦN I. HIỂU ĐÚNG CÔNG CỤ</h1>
+</section>
+</article><article class="book-chapter chapter" id="ch004" aria-label="Chương 1. AI có thể giúp gì, và không thể thay thế điều gì?"><section id="src-chương-1.-ai-có-thể-giúp-gì-và-không-thể-thay-thế-điều-gì">
+<h2>Chương 1. AI có thể giúp gì, và không thể thay thế điều gì?</h2>
+<p>Một bản chương trình họp dài ba trang có thể được AI rút xuống còn nửa trang trong một lần đối thoại. Người quản lý nhóm tám người đọc bản rút gọn và rất hài lòng, cho đến khi nhận ra một nội dung bị mất: ai có quyền chốt những việc chưa đạt đồng thuận?</p>
+<p>Bản tóm tắt đẹp không có nghĩa là vấn đề đã được giải quyết. Nếu điều kiện ra quyết định biến mất khỏi văn bản, phần thời gian vừa tiết kiệm có thể phải dùng để xử lý hiểu lầm sau cuộc họp.</p>
+<p>Để hợp tác tốt với AI, trước hết hãy hiểu sự khác nhau giữa công cụ có thể tạo ra một đầu ra hữu ích và một chủ thể phải chịu trách nhiệm về đầu ra ấy.</p>
+<section id="src-công-cụ-sinh-nội-dung-không-phải-nguồn-chân-lý">
+<h3>1.1. Công cụ sinh nội dung, không phải nguồn chân lý</h3>
+<p>AI tạo sinh có thể tạo văn bản, hình ảnh và các loại nội dung khác dựa trên yêu cầu và thông tin được cung cấp. Trong phạm vi cuốn sách, chúng ta chủ yếu làm việc với hệ thống đối thoại bằng ngôn ngữ. Bạn có thể đưa cho nó một đề bài, một bản ghi hoặc một đoạn văn; nó có thể giúp tóm tắt, tổ chức lại, diễn giải hay đề xuất phương án.</p>
+<p>Câu trả lời AI không tự động xác nhận nguồn, độ phù hợp hay điều kiện để kết luận đúng. Ngay cả kết quả tìm nguồn hoặc tính toán cũng phải được xem xét. NIST lưu ý AI tạo sinh có thể tạo nội dung sai dưới hình thức đáng tin, kể cả lập luận và trích dẫn [1].</p>
+<p>Đây là lý do chúng ta dùng từ “đối tác tư duy” theo nghĩa chức năng: AI giúp con người đối thoại, khám phá cách diễn đạt và thử cách giải thích khác nhau. Cách gọi đó không giả định AI có ý thức, kinh nghiệm sống hoặc trách nhiệm giống con người.</p>
+<p>Chẳng hạn, khi được đưa một biên bản họp, AI có thể liệt kê những đầu việc được nhắc đến. Nhưng việc xác định một nhiệm vụ đã thực sự được giao hay chỉ mới được đề nghị cần đối chiếu ngữ cảnh. Nếu người ghi biên bản đã viết thiếu, một câu trả lời rất tự tin không thể biến phần còn thiếu thành sự thật.</p>
+</section>
+<section id="src-đừng-nhầm-tốc-độ-chất-lượng-và-độ-đúng">
+<h3>1.2. Đừng nhầm tốc độ, chất lượng và độ đúng</h3>
+<p>Một số nghiên cứu đem lại lý do thực tế để sử dụng AI, đồng thời nhắc chúng ta về giới hạn của nó.</p>
+<p>Trong một thí nghiệm phân nhóm ngẫu nhiên với các nhiệm vụ viết chuyên môn, Shakked Noy và Whitney Zhang báo cáo thời gian thực hiện giảm và chất lượng sản phẩm tăng ở nhóm được hỗ trợ bằng ChatGPT [2]. Kết quả có ý nghĩa đối với dạng nhiệm vụ được nghiên cứu. Nó không chứng minh mọi công việc viết, kể cả công việc cần thẩm định phức tạp, đều được cải thiện như nhau.</p>
+<p>Một nghiên cứu thực nghiệm về các nhiệm vụ tư vấn quản lý của Dell’Acqua và cộng sự cho thấy sự khác biệt ngay trong cùng lĩnh vực. Khi nhiệm vụ nằm trong phạm vi năng lực phù hợp của công cụ, người sử dụng AI đạt kết quả tốt hơn trên các chỉ số được nghiên cứu. Nhưng với một nhiệm vụ được chọn ở ngoài phạm vi đó, nhóm có AI ít đưa ra lời giải đúng hơn nhóm không có AI [3]. Đây là nhận định về các nhiệm vụ và công cụ cụ thể, không phải bản đồ cố định của mọi hệ thống AI trong tương lai.</p>
+<p>Nghiên cứu của Brynjolfsson, Li và Raymond về việc triển khai công cụ hỗ trợ tại một doanh nghiệp dịch vụ khách hàng cũng cho thấy số vấn đề xử lý được mỗi giờ tăng trung bình, nhưng tác động khác nhau giữa các nhóm nhân viên [4]. Đừng biến một chỉ số của một môi trường làm việc thành tỷ lệ cải thiện chung cho cả tổ chức của bạn.</p>
+<p>Hãy phân biệt ba câu hỏi: Làm có nhanh hơn không? Sản phẩm có đáp ứng tiêu chí chất lượng không? Các nhận định quan trọng có đúng không? Một bản nháp viết nhanh có thể giúp ích cho bạn dù chưa đủ để gửi. Một phân tích sai nhưng trình bày rất chỉn chu thì không thể dùng nguyên trạng.</p>
+</section>
+<section id="src-đánh-giá-công-việc-trước-khi-giao-cho-ai">
+<h3>1.3. Đánh giá công việc trước khi giao cho AI</h3>
+<p>Thay vì hỏi “AI có làm được việc này không?”, hãy bắt đầu với ba tiêu chí: hậu quả nếu sai, khả năng kiểm tra và người chịu trách nhiệm.</p>
+<p>Ví dụ, nhờ AI đề xuất tên gọi cho một chương trình đào tạo là việc dễ xem xét lại. Bạn có thể đọc từng phương án, bỏ phương án không phù hợp và thử tiếp. Việc nhờ AI xác nhận một con số trong báo cáo gửi lãnh đạo có tính chất khác. Nếu số liệu sai, quyết định của người đọc có thể thay đổi. Khi đó, bạn cần trở về bảng dữ liệu gốc và kiểm tra cách tính.</p>
+<p>Một cách phân loại thực dụng là:</p>
+<ul>
+<li>Việc có thể thử và sửa dễ dàng: dùng AI tạo phương án, làm nháp, biến đổi cách trình bày; kiểm tra kết quả trước khi sử dụng.</li>
+<li>Việc ảnh hưởng tới kế hoạch hoặc người khác: xác định các điều kiện bắt buộc, đối chiếu bằng chứng và giao một người có trách nhiệm duyệt.</li>
+<li>Việc có hậu quả nghiêm trọng hoặc cần chuyên môn: dùng AI hỗ trợ chuẩn bị câu hỏi và tổ chức tài liệu nếu được phép; không thay thế quy trình thẩm định, chuyên gia hoặc người có thẩm quyền.</li>
+</ul>
+<p>Nếu phát hiện kết quả có thể làm phát sinh nghĩa vụ hoặc ảnh hưởng lớn, hãy nâng mức kiểm tra.</p>
+</section>
+<section id="src-bản-phân-công-ai-con-người">
+<h3>1.4. Bản phân công AI – Con người</h3>
+<p>Trở lại cuộc họp. Người quản lý có thể giao công cụ ba nhiệm vụ: đề xuất chương trình, tìm các chỗ còn thiếu trong một biên bản giả lập, và đưa ra những câu hỏi cần làm rõ. Nhóm phải tự xác định mục tiêu, thống nhất quy tắc ra quyết định và kiểm tra nội dung trước khi sử dụng.</p>
+<div><div class="table-scroll" role="region" aria-label="Bảng dữ liệu có thể cuộn ngang"><table tabindex="0">
+<colgroup>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th>Công việc</th>
+<th>Phần AI hỗ trợ</th>
+<th>Phần con người giữ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chuẩn bị chương trình</td>
+<td>Đề xuất cách sắp xếp</td>
+<td>Xác định nội dung bắt buộc</td>
+</tr>
+<tr>
+<td>Tóm tắt biên bản</td>
+<td>Phân nhóm đầu việc</td>
+<td>So với ghi chép đã xác nhận</td>
+</tr>
+<tr>
+<td>Phân tích vấn đề</td>
+<td>Nêu nguyên nhân khả dĩ</td>
+<td>Kiểm tra nguyên nhân tại thực tế</td>
+</tr>
+<tr>
+<td>Chốt hướng xử lý</td>
+<td>So sánh lựa chọn</td>
+<td>Chọn, chịu trách nhiệm, theo dõi</td>
+</tr>
+</tbody>
+</table></div>
+</div><p>Sự phân công này không bất biến. Nếu đầu việc được kiểm tra một cách đáng tin và hậu quả nếu sai thấp, mức giám sát có thể gọn hơn. Nếu một lỗi có thể gây thiệt hại lớn, kiểm tra phải chặt hơn kể cả khi AI đã làm tốt nhiều lần trước.</p>
+<p>Một câu hỏi tự kiểm rất hữu ích là: Nếu không có AI, mình có giải thích được đầu ra cần làm gì và tại sao không? Nếu câu trả lời là chưa, hãy nhờ công cụ làm rõ khái niệm hoặc tìm người đủ chuyên môn, thay vì vội giao luôn quyền kết luận.</p>
+</section>
+<section id="src-thực-hành-thiết-kế-phạm-vi-sử-dụng-ai">
+<h3>Thực hành: Thiết kế phạm vi sử dụng AI</h3>
+<p>Chọn ba việc trong tuần tới, không cần cung cấp dữ liệu riêng tư. Với mỗi việc, ghi đầu ra mong muốn, hậu quả nếu sai, cách kiểm tra và người duyệt cuối cùng. Thử phân công phần AI hỗ trợ và phần bạn tự làm. Nếu không có cách kiểm tra đáng tin, hãy thu hẹp phạm vi giao việc.</p>
+<p>Bài tập đạt mục tiêu khi bạn có thể giải thích vì sao nhanh không đồng nghĩa với đúng, và xác định một việc bạn sẽ không giao trọn cho công cụ. Khi đã phân định được trách nhiệm, chúng ta có thể tiến tới câu hỏi quan trọng hơn: công việc mình muốn giao có thực sự được xác định đúng chưa?</p>
+</section>
+</section>
+</article><article class="book-chapter chapter" id="ch005" aria-label="Chương 2. Từ câu hỏi mơ hồ đến vấn đề rõ ràng"><section id="src-chương-2.-từ-câu-hỏi-mơ-hồ-đến-vấn-đề-rõ-ràng">
+<h2>Chương 2. Từ câu hỏi mơ hồ đến vấn đề rõ ràng</h2>
+<p>Người quản lý có thể bắt đầu bằng câu hỏi “Làm sao họp nhanh hơn?”. AI trả lời ngay với nhiều mẹo tiết kiệm thời gian. Nhưng lời giải càng chi tiết thì càng dễ che đi một khó khăn: chưa rõ điều gì đang làm nhóm họp lâu, và họp lâu có thực sự là vấn đề chính hay không.</p>
+<p>Giả sử rút cuộc họp xuống một nửa nhưng những quyết định chưa được thống nhất phải chuyển thành nhiều cuộc họp nhỏ sau đó. Nhóm đã đạt chỉ tiêu thời gian của một cuộc họp nhưng chưa chắc cải thiện công việc. Một câu hỏi hợp lý cần chứa đựng cả đích đến lẫn điều không được đánh mất.</p>
+<section id="src-triệu-chứng-vấn-đề-mục-tiêu-và-tiêu-chí">
+<h3>2.1. Triệu chứng, vấn đề, mục tiêu và tiêu chí</h3>
+<p>Triệu chứng là điều bạn quan sát được. Nhóm họp kéo dài là một triệu chứng. Người tham dự thường phải hỏi lại ai làm việc gì sau cuộc họp cũng là triệu chứng. Chúng không cho biết nguyên nhân chắc chắn.</p>
+<p>Vấn đề là khoảng cách đáng quan tâm giữa hiện trạng và mong muốn. Nhóm có thể đang dành nhiều thời gian để trao đổi mà vẫn chưa xác định rõ quyết định hoặc trách nhiệm. Trước khi kết luận, cần xem những biên bản thực tế và hỏi các thành viên.</p>
+<p>Mục tiêu mô tả trạng thái mong muốn. Trong mô phỏng, người quản lý đề xuất mức 60 phút thay cho 90 phút, đồng thời giữ chất lượng quyết định. Tiêu chí cho phép đánh giá mục tiêu: thời lượng, số quyết định có người phụ trách và mốc hoàn thành, những nội dung quan trọng còn bỏ sót. Chúng phải được định nghĩa trước, nếu không nhóm có thể thay đổi cách đo sau khi biết kết quả.</p>
+<p>Hãy thử so sánh:</p>
+<ul>
+<li>“Tối ưu cuộc họp hàng tuần.”</li>
+<li>“Tìm phương án giảm thời lượng họp tuần của nhóm tám người từ mức giả định 90 phút xuống khoảng 60 phút, với điều kiện các quyết định cần thiết được ghi nhận và mỗi đầu việc đã chốt có người chịu trách nhiệm.”</li>
+</ul>
+<p>Câu thứ hai chưa nói nguyên nhân hay giải pháp. Điểm mạnh của nó là giúp các phương án tương lai được đánh giá trên cùng một mục tiêu. Nó cũng cho người sử dụng AI một tiêu chuẩn để phát hiện câu trả lời đi lệch hướng.</p>
+</section>
+<section id="src-hãy-tự-suy-nghĩ-một-lượt-trước-khi-hỏi">
+<h3>2.2. Hãy tự suy nghĩ một lượt trước khi hỏi</h3>
+<p>Nếu nhận lời giải trước khi hình thành quan điểm ban đầu, bạn có thể khó nhận ra phần nào trong lời giải nhuốm giả định của người khác hoặc của công cụ. Không cần viết một bài phân tích dài, chỉ cần một khoảng dừng: mình biết gì, nghi ngờ gì, cần biết thêm gì?</p>
+<p>Trong tình huống họp, người quản lý có thể ghi hai giả thuyết. Thứ nhất, nhóm đang dùng thời gian họp để đọc lại thông tin vốn có thể gửi trước. Thứ hai, nhóm chưa thống nhất ai được quyền kết luận các việc cần quyết định. Hai giả thuyết dẫn đến những cách kiểm tra khác nhau: xem thành phần chương trình họp và xem cách xử lý các quyết định còn treo.</p>
+<p>Chúng cũng có thể cùng tồn tại. Việc đưa nhiều giả thuyết giúp người quản lý không cố tìm bằng chứng cho một cách giải thích duy nhất.</p>
+<p>Một thí nghiệm của Buçinca, Malaya và Gajos nghiên cứu những thiết kế buộc người dùng suy nghĩ kỹ hơn trước khi tiếp nhận khuyến nghị AI. Trong nhiệm vụ nghiên cứu cụ thể, một số thiết kế giúp giảm việc làm theo đề xuất sai, nhưng không bảo đảm cải thiện kết quả tổng thể so với hình thức AI giải thích đơn giản [5]. Kết quả đó gợi ý lý do để tạo một khoảng dừng suy xét; không chứng minh mọi trường hợp cần trả lời độc lập trước khi dùng AI.</p>
+<p>Nếu bạn chưa hiểu một chủ đề và thực sự chưa có giả thuyết, hãy viết rõ “chưa biết”. Bạn có thể nhờ AI cung cấp kiến thức nền, sau đó tự diễn đạt lại. Không cần cố tỏ ra am hiểu để bước tự suy nghĩ có ý nghĩa.</p>
+</section>
+<section id="src-năm-thành-phần-của-một-yêu-cầu-có-ngữ-cảnh">
+<h3>2.3. Năm thành phần của một yêu cầu có ngữ cảnh</h3>
+<p>Một lời nhờ có thể ngắn nhưng nên làm rõ những thành phần cần thiết. Khung sau do cuốn sách đề xuất để phục vụ công việc thường ngày, không phải công thức bảo đảm chất lượng:</p>
+<p><strong>Mục tiêu:</strong> Tôi muốn đạt được điều gì? <strong>Dữ liệu:</strong> Tôi có gì, phần nào còn thiếu? <strong>Ràng buộc:</strong> Điều không được thay đổi hoặc không được tiết lộ? <strong>Đầu ra:</strong> Tôi cần một phân tích, danh sách phương án hay bản kế hoạch? <strong>Kiểm chứng:</strong> Dựa vào đâu để biết phương án phù hợp?</p>
+<p>Áp dụng khung đó, một yêu cầu có thể viết như sau:</p>
+<blockquote>
+<p>Hãy giúp tôi làm rõ vấn đề họp tuần của một nhóm giả lập tám người. Mục tiêu dự kiến là giảm từ 90 xuống 60 phút mà không làm mất quyết định cần thiết hoặc trách nhiệm. Tôi chưa có nhật ký đo thực tế. Đưa ra ba giả thuyết nguyên nhân khác nhau, thông tin cần thu thập để kiểm tra từng giả thuyết, rồi đề xuất các lựa chọn ít rủi ro. Phân biệt dữ liệu tôi cung cấp với giả định của bạn; không đưa tỷ lệ cải thiện nếu thiếu căn cứ.</p>
+</blockquote>
+<p>Thay vì đòi một kế hoạch hoàn chỉnh ngay, người quản lý có thể dùng câu trả lời để xác định việc cần làm trước. Nếu AI đề xuất khảo sát thành viên, anh cần xem câu hỏi khảo sát có trung lập không; nếu AI nhắc đến biên bản, anh cần kiểm tra quyền sử dụng thông tin và loại bỏ chi tiết không cần thiết.</p>
+<p>Quan trọng là biết thông tin nào có thể thay đổi kết luận. Chẳng hạn, nếu vấn đề nằm ở quyền quyết định, số người tham dự chưa chắc là biến quan trọng nhất.</p>
+</section>
+<section id="src-để-ai-phản-biện-cả-đề-bài">
+<h3>2.4. Để AI phản biện cả đề bài</h3>
+<p>Bạn có thể yêu cầu: “Câu hỏi của tôi đang ngầm giả định điều gì? Có cách diễn đạt nào giúp tránh nhảy đến kết luận? Dữ kiện nào nếu thay đổi sẽ làm mục tiêu hiện tại không còn phù hợp?”</p>
+<p>Giả sử AI chỉ ra rằng việc yêu cầu tất cả thành viên đọc tài liệu trước họp có thể chuyển gánh nặng thời gian sang lúc chuẩn bị. Đó là một nhận định đáng kiểm tra, không phải lý do tự động bác bỏ giải pháp. Người quản lý có thể bổ sung một tiêu chí: đo cả thời gian chuẩn bị phát sinh, không chỉ thời gian họp.</p>
+<p>Đối với công việc đơn giản, không cần dùng đủ năm trường mỗi lần. Bạn chỉ cần chỉ rõ điều đang làm và điều cần giữ. Đối với việc có ảnh hưởng đến nhiều người, việc viết một phiếu định vấn đề thường giúp tạo ra điểm tham chiếu để mọi bên không tranh luận lệch nhau.</p>
+</section>
+<section id="src-thực-hành-phiếu-định-vấn-đề">
+<h3>Thực hành: Phiếu định vấn đề</h3>
+<p>Chọn một câu hỏi của bạn và ghi năm trường:</p>
+<ol>
+<li>Mục tiêu và lý do quan trọng.</li>
+<li>Hiện trạng và căn cứ đang có.</li>
+<li>Giả thuyết ban đầu và điều chưa biết.</li>
+<li>Ràng buộc cần giữ.</li>
+<li>Dấu hiệu cho biết kết quả đạt yêu cầu.</li>
+</ol>
+<p>Sau khi AI phản biện, hãy sửa phiếu nếu phát hiện giả định thiếu căn cứ, nhưng lưu lại lý do thay đổi. Bạn đạt mục tiêu bài tập khi có thể mô tả vấn đề mà không đồng nhất nó với một giải pháp cụ thể. Bước kế tiếp là kiểm tra những nhận định xuất hiện trong cuộc đối thoại, bởi một đề bài tốt không bảo đảm câu trả lời đã đúng.</p>
+</section>
+</section>
+</article><article class="book-chapter part" id="ch006" aria-label="PHẦN II. THỰC HÀNH TƯ DUY CÓ KIỂM CHỨNG"><section id="src-phần-ii.-thực-hành-tư-duy-có-kiểm-chứng">
+<h1>PHẦN II. THỰC HÀNH TƯ DUY CÓ KIỂM CHỨNG</h1>
+</section>
+</article><article class="book-chapter chapter" id="ch007" aria-label="Chương 3. Từ thông tin đến bằng chứng"><section id="src-chương-3.-từ-thông-tin-đến-bằng-chứng">
+<h2>Chương 3. Từ thông tin đến bằng chứng</h2>
+<p>Cuộc họp tuần của một nhóm tám người thường kéo dài 90 phút. Người quản lý muốn rút xuống còn 60 phút nhưng không làm mất những quyết định quan trọng hay khiến trách nhiệm trở nên mơ hồ. Anh mô tả vấn đề cho AI và nhận được một câu trả lời giả lập rất thuyết phục:</p>
+<blockquote>
+<p>“Rút ngắn cuộc họp sẽ giúp năng suất tăng 30%. Nhóm nên chuyển toàn bộ báo cáo tiến độ sang hình thức cập nhật bằng văn bản.”</p>
+</blockquote>
+<p>Nếu đọc nhanh, người quản lý có thể thấy đề xuất hợp lý. Nhưng điều gì trong câu trả lời này thực sự được biết? Con số 30% đến từ đâu? Năng suất được đo bằng gì? Và tại sao phải chuyển <em>toàn bộ</em> báo cáo sang văn bản?</p>
+<p>Trong tình huống giả lập xuyên suốt cuốn sách, con số ấy không có nguồn. Nó được đưa ra để chúng ta thực hành kiểm chứng, không phải để mô tả một kết quả nghiên cứu.</p>
+<p>Ở chương này, chúng ta chuyển từ việc đặt câu hỏi rõ ràng sang bước thứ tư trong quy trình đối tác tư duy: kiểm chứng những gì nhận được sau khi đối thoại với AI.</p>
+<section id="src-bốn-loại-nội-dung-cần-phân-biệt">
+<h3>3.1. Bốn loại nội dung cần phân biệt</h3>
+<p>Một câu trả lời có thể trộn lẫn nhiều loại nội dung. Trước khi đánh giá nó đúng hay sai, hãy xác định từng câu đang làm nhiệm vụ gì.</p>
+<p><strong>Dữ kiện</strong> là thông tin có căn cứ để đối chiếu. Chẳng hạn, nếu nhật ký họp ghi nhận đầy đủ thời gian bắt đầu và kết thúc, người quản lý có thể tính được thời lượng thực tế. Riêng con số 90 phút trong tình huống này chỉ là dữ kiện được đặt ra trong mô phỏng, không phải số đo của một tổ chức thật.</p>
+<p><strong>Giả định</strong> là điều tạm chấp nhận để tiếp tục phân tích. Ví dụ: các thành viên có thể đọc bản cập nhật trước cuộc họp. Giả định ấy có thể đúng với người này nhưng không đúng với người khác.</p>
+<p><strong>Suy luận</strong> là kết luận được rút ra từ dữ kiện và giả định. Nếu một phần cuộc họp dùng để đọc lại thông tin mà mọi người đã biết, chuyển phần đó sang văn bản có thể giảm thời gian trao đổi. Từ “có thể” quan trọng: hiệu quả còn phụ thuộc vào chất lượng cập nhật và việc mọi người có thực sự đọc hay không.</p>
+<p><strong>Ý kiến hoặc đề xuất</strong> thể hiện một lựa chọn, một ưu tiên hay một cách đánh giá. Chọn 60 phút làm mục tiêu là một quyết định thiết kế, chứ không phải bằng chứng rằng 60 phút luôn là thời lượng lý tưởng.</p>
+<p>Bốn loại nội dung này không đối lập nhau. Một quyết định tốt thường cần cả dữ kiện, giả định được nói rõ, suy luận hợp lý và phán đoán về mục tiêu. Vấn đề xuất hiện khi một loại bị trình bày dưới danh nghĩa của loại khác.</p>
+</section>
+<section id="src-câu-trả-lời-trôi-chảy-chưa-phải-câu-trả-lời-đáng-tin">
+<h3>3.2. Câu trả lời trôi chảy chưa phải câu trả lời đáng tin</h3>
+<p>Trong tài liệu quản trị rủi ro AI tạo sinh, Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ (NIST) mô tả hiện tượng hệ thống có thể sinh ra nội dung sai nhưng trình bày một cách tự tin, kể cả lập luận hoặc trích dẫn không có căn cứ [1]. Hiện tượng này thường được gọi là ảo giác của AI.</p>
+<p>Vì vậy, một đường dẫn nghe có vẻ chính thống hoặc một trích dẫn ghi đầy đủ tên tác giả chưa đủ để khẳng định nội dung đã được kiểm chứng. Ngay cả khi tài liệu tồn tại, nó có thể không hỗ trợ kết luận mà AI gán cho nó.</p>
+<p>Hãy tách việc kiểm tra thành hai câu hỏi:</p>
+<ul>
+<li>Nguồn này là ai, có đáng tin cậy đối với vấn đề đang xét không?</li>
+<li>Nguồn thực sự nói gì, và điều đó có hỗ trợ đúng nhận định đang xem xét không?</li>
+</ul>
+<p>Để giải quyết câu hỏi thứ nhất, có thể vận dụng phương pháp đọc ngang. Trong nghiên cứu về đánh giá thông tin trực tuyến, Sam Wineburg và Sarah McGrew quan sát thấy những người kiểm chứng thông tin chuyên nghiệp thường rời trang đang đọc để tìm hiểu về nguồn đó từ các nơi khác [6]. Đây là nghiên cứu về đánh giá website, không phải thử nghiệm riêng đối với AI. Giá trị ứng dụng ở đây là thói quen không đánh giá độ tin cậy chỉ dựa trên những gì một nguồn nói về chính nó.</p>
+<p>Đối với câu hỏi thứ hai, hãy tìm tài liệu gốc rồi đọc phần liên quan. Kiểm tra đối tượng, phương pháp, thời điểm, phạm vi và giới hạn kết luận. Một nghiên cứu về thời gian họp không mặc nhiên chứng minh năng suất lao động tăng. Một kết quả ở một doanh nghiệp cũng không nhất thiết áp dụng được cho nhóm của bạn.</p>
+<p>Nếu năm bài viết đều dẫn lại cùng một báo cáo, bạn mới có một nguồn bằng chứng gốc, không phải năm nguồn độc lập.</p>
+</section>
+<section id="src-sổ-kiểm-chứng-từ-nghi-ngờ-đến-hành-động">
+<h3>3.3. Sổ kiểm chứng: từ nghi ngờ đến hành động</h3>
+<p>Không cần xác minh từng từ trong mọi câu trả lời. Hãy ưu tiên những nhận định mà nếu sai sẽ làm thay đổi quyết định. Cuốn sách đề xuất một sổ kiểm chứng ngắn gồm năm trường:</p>
+<div><div class="table-scroll" role="region" aria-label="Bảng dữ liệu có thể cuộn ngang"><table tabindex="0">
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th>Nhận định</th>
+<th>Nguồn hoặc căn cứ</th>
+<th>Phạm vi, giới hạn</th>
+<th>Mức độ tin cậy</th>
+<th>Hành động</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Họp 90 phút</td>
+<td>Giả định tình huống</td>
+<td>Chưa đo thực tế</td>
+<td>Chưa kiểm chứng</td>
+<td>Đối chiếu nhật ký</td>
+</tr>
+<tr>
+<td>Năng suất tăng 30%</td>
+<td>Không có nguồn</td>
+<td>Chỉ là câu trả lời giả lập</td>
+<td>Không đủ căn cứ</td>
+<td>Loại khỏi đề xuất</td>
+</tr>
+<tr>
+<td>Mục tiêu 60 phút</td>
+<td>Lựa chọn của nhóm</td>
+<td>Phải giữ chất lượng quyết định</td>
+<td>Không áp dụng*</td>
+<td>Theo dõi khi thử</td>
+</tr>
+</tbody>
+</table></div>
+</div><p>*Độ tin cậy của bằng chứng không phải thước đo phù hợp cho một mục tiêu được lựa chọn. Mục tiêu cần được đánh giá về tính khả thi.</p>
+<p>Có thể dùng ba mức độ thực dụng: đủ căn cứ trong phạm vi xác định; có căn cứ một phần; chưa đủ căn cứ. Nếu bằng chứng bác bỏ nhận định, hãy ghi riêng là bị bác bỏ và không tiếp tục dùng. Đừng yêu cầu AI tự chấm xác suất đúng rồi xem con số đó như kết quả xác minh.</p>
+<p>Sau đó, tính lại những gì có thể tính. Từ 90 xuống 60 phút là giảm 30 phút, tương đương một phần ba thời lượng. Với tám người cùng tham dự đầy đủ, nếu mục tiêu đạt được, mỗi cuộc họp sẽ giảm tổng cộng bốn giờ-người tham dự. Nhưng nếu mọi người phải dành thêm thời gian chuẩn bị trước cuộc họp, phần tiết kiệm ròng có thể nhỏ hơn. Không thể từ phép tính trên suy ra năng suất toàn nhóm tăng 30%.</p>
+<p>Bạn có thể nhờ AI hỗ trợ bằng yêu cầu:</p>
+<blockquote>
+<p>Hãy tách những nhận định trong câu trả lời này thành dữ kiện, giả định, suy luận và đề xuất. Chỉ ra nhận định nào ảnh hưởng lớn nhất đến quyết định; cho biết căn cứ đã có và điều còn thiếu. Nếu nêu nguồn, hãy chỉ rõ phần liên quan và không tự điền thông tin chưa xác minh.</p>
+</blockquote>
+<p>Đây là bước chuẩn bị cho việc kiểm chứng, không phải chứng nhận rằng mọi câu trả lời đã đúng. Bạn vẫn cần mở nguồn, xem dữ liệu gốc và kiểm tra phép tính.</p>
+</section>
+<section id="src-khi-nào-nên-dừng-hoặc-thay-đổi-kết-luận">
+<h3>3.4. Khi nào nên dừng hoặc thay đổi kết luận?</h3>
+<p>Đôi khi, dù đã tìm kiếm, bạn vẫn không có đủ bằng chứng. Lúc này có ba cách xử lý: diễn đạt kết luận thận trọng hơn, loại bỏ nhận định không cần thiết, hoặc tạm hoãn quyết định để thu thập thông tin hay hỏi người có chuyên môn.</p>
+<p>Trở lại nhóm tám người. Người quản lý không cần chứng minh năng suất tăng 30% để cân nhắc một thử nghiệm nhỏ. Anh chỉ cần xác định vấn đề, đặt điều kiện an toàn cho việc thử và chuẩn bị cách đo lường.</p>
+<p>Thay vì nói “phương pháp mới sẽ tăng năng suất”, anh có thể nói “chúng ta sẽ thử giảm thời lượng họp, đồng thời theo dõi xem các quyết định có được ghi nhận và phân công đầy đủ hay không”.</p>
+<p>Đối với việc ít rủi ro, một thử nghiệm có thể đảo ngược thường giúp thu thập căn cứ thực tế. Đối với việc có hậu quả lớn hoặc đòi hỏi chuyên môn, đừng dùng thử nghiệm tùy tiện thay cho thẩm định phù hợp.</p>
+<p>Điều cốt lõi không phải lúc nào cũng là tìm được câu trả lời chắc chắn. Đó là biết mình có đủ căn cứ để làm gì và chưa đủ căn cứ để làm gì.</p>
+</section>
+<section id="src-thực-hành-kiểm-tra-một-câu-trả-lời-của-ai">
+<h3>Thực hành: Kiểm tra một câu trả lời của AI</h3>
+<p>Chọn một câu trả lời AI liên quan đến công việc hoặc việc học của bạn, không đưa dữ liệu cá nhân hay bí mật vào công cụ.</p>
+<ol>
+<li>Tách ít nhất năm nhận định và phân loại chúng.</li>
+<li>Chọn hai nhận định có ảnh hưởng lớn nhất đến quyết định.</li>
+<li>Tìm nguồn gốc hoặc đối chiếu với dữ liệu được phép sử dụng.</li>
+<li>Ghi kết quả và điều kiện giới hạn vào sổ kiểm chứng.</li>
+<li>Viết lại kết luận, loại bỏ phần không đủ căn cứ hoặc ghi rõ điều chưa biết.</li>
+</ol>
+<p>Bài tập đạt mục tiêu khi bạn có thể giải thích bằng lời của mình vì sao giữ lại một nhận định, vì sao không giữ nhận định khác và điều gì có thể khiến bạn thay đổi kết luận.</p>
+<p>Đó cũng là nền tảng cho chương tiếp theo: so sánh các phương án và đưa ra lựa chọn có lý do.</p>
+</section>
+</section>
+</article><article class="book-chapter chapter" id="ch008" aria-label="Chương 4. Từ lập luận đến lựa chọn"><section id="src-chương-4.-từ-lập-luận-đến-lựa-chọn">
+<h2>Chương 4. Từ lập luận đến lựa chọn</h2>
+<p>Sau khi bỏ nhận định thiếu nguồn ở chương trước, người quản lý vẫn phải đối diện một lựa chọn. Nhóm nên cố định thời lượng họp? Nên chuyển phần cập nhật tiến độ sang văn bản? Hay nên kết hợp cả hai? Không có nghiên cứu nào có thể thay anh quyết định khi chưa biết hoàn cảnh của nhóm, mục tiêu ưu tiên và nguồn lực được phép sử dụng.</p>
+<p>Đó là lúc AI có thể đóng vai trò một bên đối thoại: giúp mở rộng các khả năng, nêu điều kiện và phản biện. Công cụ không cần quyết định thay chúng ta để có giá trị.</p>
+<section id="src-tạo-nhiều-phương-án-thực-sự-khác-nhau">
+<h3>4.1. Tạo nhiều phương án thực sự khác nhau</h3>
+<p>Những cuộc tranh luận thiếu hiệu quả đôi khi bắt đầu từ một sự lựa chọn giả tạo: tiếp tục cách cũ hoặc áp dụng một công cụ mới. Trong thực tế, còn có thể sửa quy trình đang có, làm thử một phần, thay đổi cách phân công hoặc chưa thay đổi gì trong khi thu thập dữ liệu.</p>
+<p>Trong tình huống nhóm họp, hãy xem xét ba phương án:</p>
+<ul>
+<li>A: giữ họp đồng bộ nhưng giới hạn 60 phút, sắp xếp ưu tiên trước và dành thời gian kết luận.</li>
+<li>B: chuyển cập nhật tiến độ sang văn bản; chỉ họp khi có vấn đề cần xử lý chung.</li>
+<li>C: thử kết hợp cập nhật trước họp với một cuộc họp ngắn tập trung vào quyết định; giữ khả năng quay lại cách cũ nếu có vấn đề.</li>
+</ul>
+<p>Phương án A ít thay đổi thói quen hiện có nhưng có thể không xử lý được việc lặp thông tin. B giúp cá nhân cập nhật theo thời gian phù hợp, nhưng trách nhiệm đọc và trả lời văn bản có thể trở thành gánh nặng mới. C tạo cơ hội học từ một thử nghiệm có phạm vi giới hạn, song yêu cầu thiết kế và theo dõi.</p>
+<p>Không nên giả định tại sao một phương án tốt hơn chỉ vì nó có nhiều tính năng hơn. Hãy hỏi xem nguyên nhân nào đã được xác nhận, lợi ích nào mới là dự kiến và rủi ro nào chưa thể đo. Nếu chưa đủ căn cứ, chúng ta có thể chọn một phương án để học thêm thay vì chọn nó như giải pháp vĩnh viễn.</p>
+</section>
+<section id="src-một-ma-trận-để-nhìn-thấy-đánh-đổi">
+<h3>4.2. Một ma trận để nhìn thấy đánh đổi</h3>
+<p>Điều gì thực sự quan trọng với nhóm? Tiết kiệm thời gian phải đi cùng với việc bảo toàn chất lượng quyết định. Chi phí phối hợp cũng cần được xem xét vì một cuộc họp ngắn hơn có thể khiến thành viên phải chuẩn bị lâu hơn.</p>
+<p>Bảng sau là số liệu minh họa do cuốn sách xây dựng, không phải kết quả đánh giá của nhóm thật. Ba tiêu chí tạm thời được chấm từ 1 đến 5, trong đó 5 là thuận lợi nhất. Mỗi mức điểm phải có lý do và được thay thế bằng bằng chứng khi có điều kiện.</p>
+<div><div class="table-scroll" role="region" aria-label="Bảng dữ liệu có thể cuộn ngang"><table tabindex="0">
+<thead>
+<tr>
+<th>Tiêu chí</th>
+<th>Trọng số</th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Giữ chất lượng quyết định</td>
+<td>50%</td>
+<td>4</td>
+<td>2</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Tiết kiệm thời gian tổng thể</td>
+<td>30%</td>
+<td>3</td>
+<td>5</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Ít gánh nặng phối hợp mới</td>
+<td>20%</td>
+<td>5</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Điểm minh họa có trọng số</td>
+<td>100%</td>
+<td>3,9</td>
+<td>3,1</td>
+<td>4,3</td>
+</tr>
+</tbody>
+</table></div>
+</div><p>Điểm của A bằng 0,5 × 4 + 0,3 × 3 + 0,2 × 5, tức 3,9. C được ưu tiên dưới giả định đang dùng, vì chất lượng quyết định được coi trọng hơn sự tiện lợi khi chuyển đổi.</p>
+<p>Nhưng nếu nhóm đang thiếu nguồn lực để thay đổi cách làm, trọng số có thể là 30% cho chất lượng, 20% cho thời gian và 50% cho gánh nặng phối hợp. Khi ấy, điểm của A là 4,3; B là 3,1; C là 3,8. Thứ tự giữa A và C đã thay đổi.</p>
+<p>Bảng điểm không phát hiện chân lý nào mới. Nó làm lộ rõ một lựa chọn vốn có: nhóm đang ưu tiên giá trị nào và chấp nhận đánh đổi ra sao. Các con số khác biệt rất nhỏ cũng không đồng nghĩa với sự khác biệt thực chất, nhất là khi điểm đầu vào chỉ là nhận định sơ bộ.</p>
+<p>Trước khi cộng điểm, hãy loại hoặc sửa phương án vi phạm điều kiện bắt buộc. Chẳng hạn, nếu người có trách nhiệm không thể đảm bảo ghi nhận quyết định, ưu thế về thời gian không thể bù trực tiếp cho thiếu sót ấy.</p>
+</section>
+<section id="src-thử-làm-cho-lập-luận-của-mình-thất-bại">
+<h3>4.3. Thử làm cho lập luận của mình thất bại</h3>
+<p>Khi đã nghiêng về C, người quản lý có thể dùng AI để tạo một lập luận phản đối chính phương án đó. Đây không phải việc bắt công cụ tranh luận cho hay; mục đích là phát hiện điều kiện có thể khiến lựa chọn không hiệu quả.</p>
+<p>Gary Klein giới thiệu cách xem trước nguyên nhân thất bại của một dự án bằng việc giả sử dự án đã không thành công và xem xét những lý do có thể xảy ra [7]. Cuốn sách vận dụng ý tưởng này ở phạm vi một thử nghiệm nhóm nhỏ, không coi đó là bảo đảm dự án sẽ thành công.</p>
+<p>Hãy giả định nhóm thử cách kết hợp trong hai tuần nhưng vẫn mất thời gian. Một khả năng là các thành viên không đọc cập nhật trước họp; khả năng khác là tài liệu chuẩn bị dài đến mức tổng thời gian tăng; hoặc những câu hỏi khó tiếp tục bị hoãn vì chưa có người ra quyết định.</p>
+<p>Với mỗi khả năng, yêu cầu AI đề xuất một cách kiểm tra và dấu hiệu cảnh báo sớm. Chẳng hạn, nếu tài liệu chuẩn bị gây quá tải, nhóm cần đo thời gian đọc; nếu quyết định bị hoãn, cần xem lý do hoãn và người có quyền xử lý. Không cần tìm cách bác bỏ mọi rủi ro, chỉ cần xác định rủi ro nào có thể làm thay đổi lựa chọn.</p>
+<p>Bạn có thể đặt câu hỏi:</p>
+<blockquote>
+<p>Tôi đang nghiêng về phương án C vì muốn bảo toàn chất lượng quyết định. Hãy trình bày lý do tốt nhất để chọn A thay cho C; nêu những giả định quan trọng nhất của cả hai và thông tin nào sẽ khiến lựa chọn thay đổi. Không coi điểm tôi đưa ra là phép đo đã được xác nhận.</p>
+</blockquote>
+</section>
+<section id="src-kết-luận-thuộc-về-người-quyết-định">
+<h3>4.4. Kết luận thuộc về người quyết định</h3>
+<p>Trong khảo sát của Lee và cộng sự, mức tin tưởng cao hơn vào AI tạo sinh có liên hệ với ít nỗ lực tư duy phản biện hơn theo tự báo cáo của người lao động tri thức [8]. Điều đó không chứng minh AI làm mất kỹ năng suy nghĩ, cũng không cho phép dự đoán chắc chắn hành vi của từng người. Nó nhắc chúng ta lưu ý cách mình kiểm tra một câu trả lời khi đã có sẵn niềm tin vào công cụ.</p>
+<p>Kết quả thực nghiệm của Buçinca và cộng sự cũng cho thấy việc thiết kế thêm khoảng dừng suy xét có thể giúp chống làm theo đề xuất sai trong nhiệm vụ cụ thể, nhưng có đánh đổi về trải nghiệm và không bảo đảm cải thiện tổng thể [5]. Vì vậy không cần tạo thủ tục dài cho mọi quyết định. Hãy dành sự kiểm tra độc lập cho phần có hậu quả đáng kể.</p>
+<p>Người quản lý ghi lựa chọn của mình trước khi nhờ AI chốt lại bảng: thử C trong hai tuần, vì muốn thu thập thông tin về cả thời gian và chất lượng quyết định; dừng nếu nội dung quan trọng không được giải quyết hoặc gánh nặng phối hợp trở nên quá lớn. Đây là lựa chọn có thể đảo ngược, không phải kết luận rằng C tối ưu cho mọi nhóm.</p>
+</section>
+<section id="src-thực-hành-bản-ghi-quyết-định-một-trang">
+<h3>Thực hành: Bản ghi quyết định một trang</h3>
+<p>Chọn một vấn đề ít rủi ro. Liệt kê ít nhất hai phương án, kể cả chưa thay đổi nếu hợp lý. Xác định ba tiêu chí và các điều kiện không thể đánh đổi, đặt trọng số, ghi lý do cho từng mức điểm. Thử thay đổi trọng số hoặc điểm chưa chắc chắn xem thứ tự có thay đổi không.</p>
+<p>Cuối cùng, ghi lựa chọn, người chịu trách nhiệm, điều kiện xem xét lại và thông tin cần thu thập. Bài tập đạt mục tiêu nếu bạn có thể giải thích vì sao chọn một hướng và điều gì có thể khiến mình đổi ý. Sau đó, hãy biến quyết định thành một thử nghiệm thực tế.</p>
+</section>
+</section>
+</article><article class="book-chapter part" id="ch009" aria-label="PHẦN III. CHUYỂN HIỂU BIẾT THÀNH HÀNH ĐỘNG"><section id="src-phần-iii.-chuyển-hiểu-biết-thành-hành-động">
+<h1>PHẦN III. CHUYỂN HIỂU BIẾT THÀNH HÀNH ĐỘNG</h1>
+</section>
+</article><article class="book-chapter chapter" id="ch010" aria-label="Chương 5. Từ quyết định đến kế hoạch"><section id="src-chương-5.-từ-quyết-định-đến-kế-hoạch">
+<h2>Chương 5. Từ quyết định đến kế hoạch</h2>
+<p>Người quản lý chọn thử phương án kết hợp trong hai tuần. AI đề xuất một kế hoạch gồm các mốc, hình thức cập nhật, chương trình họp và báo cáo kết quả. Một bản kế hoạch có thể trông hoàn chỉnh mà vẫn thiếu điều quan trọng: người sẽ thực hiện từng việc, dữ liệu so sánh trước và sau, và cách xử lý khi kết quả không như mong muốn.</p>
+<p>Quyết định chỉ có thể đi vào thực tế nếu chuyển thành những hành động có trách nhiệm và có bằng chứng. Thử nghiệm không phải lời hứa cải thiện mà là cách để nhóm biết lựa chọn có đáng tiếp tục hay không.</p>
+<section id="src-nối-mục-tiêu-với-việc-làm">
+<h3>5.1. Nối mục tiêu với việc làm</h3>
+<p>Hãy viết lại quyết định dưới dạng một câu có thể kiểm tra: trong hai tuần, nhóm thử gửi cập nhật trước họp, dành thời gian họp cho nội dung cần trao đổi và quyết định, hướng đến khoảng 60 phút mà vẫn ghi nhận đầy đủ các quyết định cần thiết.</p>
+<p>Bây giờ xác định ai thực hiện những việc cụ thể. Bảng minh họa sau dùng vai trò thay cho tên cá nhân; trong thực tế, người phụ trách phải được nhóm xác nhận.</p>
+<div><div class="table-scroll" role="region" aria-label="Bảng dữ liệu có thể cuộn ngang"><table tabindex="0">
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<thead>
+<tr>
+<th>Việc cần làm</th>
+<th>Người chịu trách nhiệm</th>
+<th>Khi nào</th>
+<th>Bằng chứng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thống nhất nội dung cần quyết định</td>
+<td>Người quản lý</td>
+<td>Trước khi thử</td>
+<td>Chương trình có mục quyết định</td>
+</tr>
+<tr>
+<td>Gửi cập nhật ngắn</td>
+<td>Từng thành viên</td>
+<td>Trước mỗi cuộc họp</td>
+<td>Cập nhật đã gửi</td>
+</tr>
+<tr>
+<td>Kiểm tra quyết định và phân công</td>
+<td>Chủ trì và người ghi nhận</td>
+<td>Cuối mỗi cuộc họp</td>
+<td>Biên bản được xác nhận</td>
+</tr>
+<tr>
+<td>Đo thời gian họp và chuẩn bị</td>
+<td>Người theo dõi thử nghiệm</td>
+<td>Mỗi tuần</td>
+<td>Nhật ký có cùng quy ước đo</td>
+</tr>
+<tr>
+<td>Xem xét tiếp tục hay dừng</td>
+<td>Người quản lý cùng nhóm</td>
+<td>Cuối tuần 2</td>
+<td>Bản ghi quyết định</td>
+</tr>
+</tbody>
+</table></div>
+</div><p>AI có thể tạo mẫu theo dõi, nhưng không xác nhận việc đã làm nếu thiếu dữ liệu phù hợp và được phép sử dụng. Khi thử kế hoạch trong đời thực, cần thay các vai trò tạm bằng người có nhiệm vụ cụ thể và thời hạn được chấp thuận.</p>
+</section>
+<section id="src-thử-ở-quy-mô-nhỏ-giữ-đường-lui">
+<h3>5.2. Thử ở quy mô nhỏ, giữ đường lui</h3>
+<p>Một thử nghiệm tốt cần có phạm vi và điều kiện dừng. Hai tuần trong ví dụ là khoảng thời gian được lựa chọn để dễ quan sát và điều chỉnh, không phải kỳ hạn tối ưu được nghiên cứu xác nhận. Nhóm chỉ thử trên cuộc họp định kỳ của mình; không thay đổi quy trình phê duyệt, chính sách của tổ chức hoặc quyền ra quyết định.</p>
+<p>Người quản lý cần giải thích mục đích: nhóm đang học xem phần cập nhật thông tin có thể được tách khỏi phần thảo luận hay không. Thành viên được phép phản ánh khi cách mới làm họ mất thời gian hoặc không hiểu trách nhiệm. Nội dung khẩn cấp vẫn được xử lý theo quy trình phù hợp, không trì hoãn chỉ để đạt chỉ tiêu thời lượng.</p>
+<p>Trước ngày thử, cả nhóm thống nhất ba điều kiện:</p>
+<ul>
+<li>Nếu một quyết định thiết yếu không thể được xử lý do giới hạn thời gian, cho phép điều chỉnh lịch họp và ghi nhận nguyên nhân; không cắt ngang chỉ để đạt 60 phút.</li>
+<li>Nếu người nhận việc hoặc thời hạn chưa rõ, giải quyết sự mơ hồ trước khi đóng biên bản.</li>
+<li>Nếu cách mới tạo gánh nặng lớn hoặc có vấn đề vượt khả năng của nhóm, dừng hoặc thu hẹp thử nghiệm.</li>
+</ul>
+<p>Cách làm này giữ được khả năng đảo ngược. Nếu không đạt yêu cầu, nhóm có thể trở lại cách cũ, điều chỉnh nội dung hoặc thử một thay đổi nhỏ hơn. Thất bại của một thử nghiệm không nhất thiết đồng nghĩa với thất bại của toàn bộ ý tưởng: có thể giả định ban đầu không đúng hoặc cách triển khai chưa phù hợp.</p>
+</section>
+<section id="src-đo-điều-đáng-quan-tâm-không-chỉ-điều-dễ-đo">
+<h3>5.3. Đo điều đáng quan tâm, không chỉ điều dễ đo</h3>
+<p>Trước khi thử, nhóm cần có đường cơ sở. Trong tình huống mô phỏng, 90 phút là mức giả định để minh họa. Trong công việc thật, hãy dùng nhật ký những cuộc họp có thể so sánh, ghi rõ số cuộc, cách đo và những thay đổi đặc biệt. Nếu chưa có dữ liệu, dành thời gian thu thập trước khi đưa ra tuyên bố cải thiện.</p>
+<p>Một bảng theo dõi có thể gồm thời lượng, tổng thời gian chuẩn bị phát sinh, số đầu việc đã chốt có người phụ trách và thời hạn, cùng số quyết định thiết yếu còn treo. Phản hồi ngắn của thành viên cũng hữu ích để nhận ra vấn đề chưa thể hiện qua con số.</p>
+<p>Giả sử, chỉ để minh họa cách đọc kết quả, tuần thử đầu tiên họp 65 phút với năm trong sáu đầu việc đã chốt có đủ người phụ trách và thời hạn. Tuần thứ hai họp 58 phút và cả sáu đầu việc có đủ thông tin. Các con số đó chưa nói được có cải thiện hay không vì còn thiếu dữ liệu đường cơ sở về chất lượng quyết định, thời gian chuẩn bị và mức độ phức tạp của từng tuần.</p>
+<p>Tỷ lệ trong tuần đầu là 5/6, khoảng 83%; tuần hai là 6/6, bằng 100%. Không nên tính tỷ lệ nếu không có đầu việc nào đã chốt; hãy ghi không áp dụng và kiểm tra nguyên nhân. Cũng không nên coi mọi đầu việc tương đương nếu việc còn thiếu trách nhiệm là quan trọng hơn tất cả các việc đã ghi đủ.</p>
+<p>Nghiên cứu về AI trong dịch vụ khách hàng của Brynjolfsson và cộng sự sử dụng một chỉ số đầu ra cụ thể và xem xét sự khác biệt giữa người lao động [4]. Bài học phương pháp ở đây là nói rõ mình đo điều gì và chú ý khác biệt bối cảnh; không lấy kết quả ở môi trường dịch vụ khách hàng để dự báo tác động của quy trình họp.</p>
+</section>
+<section id="src-dùng-ai-để-soát-kế-hoạch">
+<h3>5.4. Dùng AI để soát kế hoạch</h3>
+<p>Trước khi bắt đầu, đưa một bản kế hoạch không chứa dữ liệu nhạy cảm cho AI và yêu cầu tìm các công việc thiếu chủ trách nhiệm, thời hạn không khả thi, chỉ số không có đường cơ sở và các điều kiện dừng còn mơ hồ. Yêu cầu công cụ ghi rõ phần nào là nhận định cần xác minh.</p>
+<p>Sau đó, tự đọc từng điểm và hỏi người có trách nhiệm. Nếu công cụ đề xuất thu thập nội dung trao đổi nội bộ, cần kiểm tra chính sách của tổ chức, quyền sử dụng dữ liệu và mục đích cần thiết; không mặc định có thể đưa mọi ghi chép lên hệ thống AI. Quản trị rủi ro, bao gồm quyền riêng tư và giám sát, là các vấn đề được NIST nêu trong hướng dẫn về AI tạo sinh [1].</p>
+<p>Khi kết thúc thử nghiệm, yêu cầu AI giúp sắp xếp số liệu đã được phép sử dụng, tách nhận định từ dữ kiện và nêu các cách giải thích khác. Nếu tuần thứ hai có ít công việc hơn, thời lượng ngắn có thể do khối lượng công việc thay đổi. Một quan sát trước và sau không tự chứng minh quan hệ nhân quả.</p>
+</section>
+<section id="src-thực-hành-kế-hoạch-thử-nghiệm-hai-tuần">
+<h3>Thực hành: Kế hoạch thử nghiệm hai tuần</h3>
+<p>Lấy một lựa chọn ở chương 4. Định nghĩa điều kiện thành công và giới hạn phạm vi, ghi đường cơ sở hoặc cách thu thập nó. Lập danh sách việc làm có người phụ trách, mốc và bằng chứng. Ghi trước ít nhất một điều kiện dừng và ngày xem xét lại.</p>
+<p>Bạn đạt mục tiêu nếu có thể phân biệt rõ việc dự định thực hiện với kết quả đã quan sát. Một kế hoạch có căn cứ mới là khởi đầu; phần khó hơn là học từ những gì xảy ra và xây dựng được thói quen không cần AI nhắc từng bước.</p>
+</section>
+</section>
+</article><article class="book-chapter chapter" id="ch011" aria-label="Chương 6. Xây dựng thói quen hợp tác với AI mà không phụ thuộc"><section id="src-chương-6.-xây-dựng-thói-quen-hợp-tác-với-ai-mà-không-phụ-thuộc">
+<h2>Chương 6. Xây dựng thói quen hợp tác với AI mà không phụ thuộc</h2>
+<p>Sau hai tuần thử nghiệm, người quản lý mở lại những nhận định đầu tiên của mình. Anh không chỉ muốn xem nhóm có họp ngắn hơn hay không, mà còn muốn biết mình đã hiểu vấn đề ban đầu tốt hơn chưa. Chẳng hạn, trong kết quả giả lập ở chương trước, tuần thứ hai đạt 58 phút và ghi đầy đủ thông tin cho sáu đầu việc. Điều đó đáng xem xét, nhưng chưa đủ kết luận năng suất cải thiện.</p>
+<p>Có thể nhóm cần thêm dữ liệu đường cơ sở và thời gian chuẩn bị; cũng có thể việc thử nghiệm đã bộc lộ một vấn đề mới. Thay vì xin AI xác nhận rằng kế hoạch thành công, anh cần phân biệt điều có thể kết luận với điều còn phải tìm hiểu.</p>
+<p>Đây là bước học lại: dùng kết quả của hành động để chỉnh sửa cách mình suy nghĩ, không chỉ dùng AI để tìm thêm một câu trả lời.</p>
+<section id="src-nhận-biết-điều-đang-được-giao-đi">
+<h3>6.1. Nhận biết điều đang được giao đi</h3>
+<p>Hãy phân biệt giao việc với giao quyền phán đoán. Nếu AI chuyển một đoạn ghi chú thành bảng và bạn kiểm tra được nội dung, công cụ đang hỗ trợ cách trình bày. Nếu AI chọn một phương án cho bạn và bạn không thể giải thích tiêu chí, công cụ đã chi phối một phần quan trọng của quyết định.</p>
+<p>Trong công việc hằng ngày, ranh giới ấy không luôn rõ. Bạn có thể yêu cầu AI tóm tắt tài liệu vì không đủ thời gian, rồi dùng bản tóm tắt để lập kế hoạch. Mỗi lần riêng lẻ có thể hợp lý. Vấn đề xảy ra khi bạn không còn khả năng nhận biết thông tin bị bỏ sót có ý nghĩa gì.</p>
+<p>Nghiên cứu khảo sát của Lee và cộng sự về người lao động tri thức ghi nhận vai trò của sự tự tin vào bản thân và niềm tin vào AI đối với nỗ lực phản biện do người tham gia tự báo cáo [8]. Đây không phải phép đo khả năng suy nghĩ của từng độc giả theo thời gian. Cuốn sách sử dụng nhận định này như lời nhắc để mỗi người quan sát chính cách mình làm việc, không dùng nó để kết luận rằng một người sử dụng AI nhiều chắc chắn sẽ phụ thuộc.</p>
+<p>Thử tự hỏi: mình có thường lấy câu trả lời đầu tiên làm chuẩn so sánh không? Mình có biết cách kiểm tra kết quả không? Khi AI đưa một kết luận trái với kinh nghiệm, mình có tìm hiểu nguyên nhân hay chỉ chấp nhận hoặc bác bỏ ngay? Những câu hỏi này phục vụ tự phản ánh chứ không phải bài kiểm tra tâm lý.</p>
+</section>
+<section id="src-biến-ai-thành-công-cụ-luyện-hiểu-biết">
+<h3>6.2. Biến AI thành công cụ luyện hiểu biết</h3>
+<p>Một người học khái niệm mới có thể yêu cầu AI giải thích đến khi thấy dễ hiểu. Nhưng cảm giác dễ hiểu khi đang đọc không đồng nghĩa với việc có thể vận dụng khi không còn lời giải trước mắt.</p>
+<p>Khung ICAP của Chi và Wylie phân biệt các dạng tham gia vào hoạt động học qua hành vi có thể quan sát, từ tiếp nhận đến tạo ra hiểu biết mới và trao đổi xây dựng [9]. Khung lý thuyết này được phát triển trong nghiên cứu học tập, không phải nghiên cứu hiệu quả của một chatbot cụ thể. Cuốn sách mượn ý tưởng về việc chủ động xử lý kiến thức để thiết kế những hoạt động tự học dưới đây.</p>
+<p>Trước khi hỏi, viết một cách giải thích ngắn theo hiểu biết hiện tại. Sau đó yêu cầu AI chỉ ra lỗ hổng, đưa trường hợp khác hoặc hỏi ngược từng điểm. Cuối cùng, đóng câu trả lời lại và giải thích lại bằng lời của mình. Nếu chưa thể diễn đạt, hãy xác định đoạn chưa hiểu và quay về nguồn phù hợp.</p>
+<p>Ví dụ, người quản lý học về chỉ số năng suất. Anh có thể nói: “Tôi nghĩ giảm thời gian họp từ 90 xuống 60 phút đồng nghĩa năng suất tăng một phần ba.” Sau bước trao đổi và kiểm chứng, anh tự sửa: “Thời lượng giảm một phần ba nếu mục tiêu đạt. Năng suất còn liên quan đến đầu ra và nguồn lực, nên chưa thể suy ra con số đó.”</p>
+<p>Lúc này giá trị của AI không nằm ở câu trả lời sửa lỗi mà ở việc người học diễn đạt lại được phân biệt giữa một chỉ số quá trình và một kết quả. Bước tiếp theo là tự áp dụng cách phân biệt ấy cho một việc khác, như đánh giá việc rút ngắn thời gian viết báo cáo nhưng tăng thời gian sửa.</p>
+</section>
+<section id="src-chọn-mức-kiểm-tra-vừa-đủ">
+<h3>6.3. Chọn mức kiểm tra vừa đủ</h3>
+<p>Nếu bạn áp dụng đầy đủ sổ kiểm chứng cho mọi câu nói của AI, quy trình có thể trở thành một gánh nặng. Ngược lại, nếu không kiểm tra những quyết định quan trọng, thời gian tiết kiệm ban đầu có thể dẫn tới việc sửa sai tốn kém.</p>
+<p>Những thiết kế tạo thêm bước suy nghĩ trong thí nghiệm của Buçinca và cộng sự có thể giảm việc làm theo khuyến nghị sai trong nhiệm vụ được thử, nhưng không bảo đảm mọi kết quả tốt hơn [5]. Vì vậy, hãy lựa chọn mức độ kiểm tra dựa vào hậu quả nếu sai, khả năng xác minh và chi phí đánh giá, như đã phân tích ở chương 1.</p>
+<p>Một cách thiết lập nhịp làm việc là ba mức:</p>
+<ul>
+<li>Nhẹ: việc dễ sửa, hậu quả thấp; đọc và kiểm tra đầu ra ngay.</li>
+<li>Vừa: việc ảnh hưởng kế hoạch hoặc người khác; giữ lại nhận định quan trọng, nguồn và lý do lựa chọn.</li>
+<li>Chặt: việc có hậu quả lớn hoặc yêu cầu chuyên môn; kiểm tra độc lập, theo quy trình có thẩm quyền và không sử dụng kết luận chưa được thẩm định.</li>
+</ul>
+<p>Không nên chọn mức chỉ vì công cụ đã quen thuộc hoặc người sử dụng có nhiều kinh nghiệm. Hãy căn cứ theo nhiệm vụ đang làm. Nếu phạm vi thay đổi từ một bản nháp nội bộ thành nội dung gửi ra ngoài, mức độ kiểm tra có thể cần thay đổi.</p>
+</section>
+<section id="src-nhịp-phản-ánh-hàng-tuần">
+<h3>6.4. Nhịp phản ánh hàng tuần</h3>
+<p>Cuối mỗi tuần, dành một khoảng thời gian để xem lại một hoặc hai việc đã sử dụng AI. Không nhất thiết ghi lại toàn bộ cuộc đối thoại. Tập trung vào bốn câu hỏi:</p>
+<ul>
+<li>Tôi đã hiểu đúng điều cần giải quyết chưa?</li>
+<li>Có nhận định nào tôi đã dùng nhưng chưa kiểm tra đủ?</li>
+<li>Lựa chọn đã tạo ra kết quả nào, và còn cách giải thích nào khác?</li>
+<li>Lần tới tôi sẽ giữ hay thay đổi một phần nào trong phương pháp?</li>
+</ul>
+<p>Người quản lý nhóm tám người sẽ trở lại phiếu định vấn đề, so sánh dự kiến với dữ liệu và hỏi các thành viên về khó khăn. Nếu đường cơ sở chưa có, anh không tuyên bố tỷ lệ cải thiện. Anh có thể tiếp tục thu thập số liệu hoặc sửa quy trình trước khi ra quyết định lâu dài. Việc quan sát như vậy còn cho phép nhận ra điều gì không cần AI hỗ trợ, chẳng hạn xác nhận trách nhiệm ngay trong cuộc họp.</p>
+<p>Hãy chọn một thói quen có thể duy trì: viết mục tiêu và điều chưa biết trước khi hỏi AI; sau khi nhận lời giải, xác định một điểm đáng nghi để kiểm tra. Với quyết định lớn, cần quy trình sâu hơn.</p>
+</section>
+<section id="src-thực-hành-kiểm-tra-năng-lực-của-chính-mình">
+<h3>Thực hành: Kiểm tra năng lực của chính mình</h3>
+<p>Chọn một quyết định đã phân tích với AI. Không mở lại câu trả lời, hãy viết theo trí nhớ: vấn đề là gì, giả thuyết nào quan trọng, phương án nào đã so sánh, nguồn hoặc dữ kiện nào đã kiểm chứng, và điều gì sẽ khiến bạn đổi ý.</p>
+<p>Sau đó mở lại hồ sơ, tìm một bất đồng hoặc sự khác biệt. Nếu bất đồng xuất phát từ việc bạn hiểu sai, sửa nhận định của mình. Nếu công cụ dùng một giả định thiếu căn cứ, ghi rõ tại sao không chấp nhận. Bạn hoàn thành bài tập khi có thể tự thực hiện các bước và biết lúc nào cần thêm nguồn hoặc chuyên gia. Không có điểm số chuẩn hóa cho bài tự đánh giá này.</p>
+<p>Điều đáng giữ lại không phải là một câu lệnh riêng lẻ, mà là năng lực nhìn ra khoảng trống trong hiểu biết và biết cách tiếp tục.</p>
+</section>
+</section>
+</article><article class="book-chapter section" id="ch012" aria-label="Kết luận. Giữ quyền phán đoán của mình"><section id="src-kết-luận.-giữ-quyền-phán-đoán-của-mình">
+<h1>Kết luận. Giữ quyền phán đoán của mình</h1>
+<p>AI có thể giúp bạn viết một kế hoạch nhanh hơn, đặt thêm câu hỏi và nhìn thấy những khả năng mà bạn chưa nghĩ đến. Nhưng nếu đầu ra chưa được kiểm tra, nếu mục tiêu chưa rõ hoặc nếu người chịu trách nhiệm không thể giải thích lý do hành động, quá trình ấy chưa đủ để tạo thành một quyết định sáng suốt.</p>
+<p>Tình huống nhóm tám người đi cùng chúng ta qua sáu chương. Ban đầu, câu hỏi dường như chỉ là làm sao để họp ngắn hơn. Qua các bước, người quản lý nhận ra mục tiêu cần bao gồm chất lượng quyết định, thời gian chuẩn bị và trách nhiệm. Anh học cách không biến con số thiếu nguồn thành một lời hứa, dùng bảng so sánh để làm lộ rõ các ưu tiên, và thiết kế thử nghiệm với điều kiện dừng. Kết quả giả lập chưa đủ chứng minh phương án thành công lâu dài. Đó không phải là một thiếu sót cần che giấu, mà là cơ hội xác định điều phải học tiếp.</p>
+<p>Bây giờ thử áp dụng vào một tình huống khác: bạn muốn rút ngắn thời gian soạn báo cáo hàng tháng. Trước khi hỏi AI chọn công cụ nào, hãy định vấn đề: công đoạn nào gây tốn thời gian và nội dung nào phải giữ? Tự ghi một giả thuyết, sau đó yêu cầu AI nêu phương án và phản biện. Kiểm tra dữ liệu cũng như yêu cầu bảo mật trước khi làm thử. Chọn phương án nhỏ, có cách đo thời gian, chất lượng và chi phí sửa sai. Sau một kỳ, nhìn lại xem giả thuyết ban đầu có đúng không.</p>
+<p>Cuốn sách không cung cấp một thuật toán bảo đảm thành công. Năng lực của công cụ, yêu cầu công việc và hoàn cảnh người sử dụng thay đổi. Bạn có thể điều chỉnh phương pháp theo những thay đổi ấy, nhưng hãy giữ một nguyên tắc: chất lượng của quyết định phụ thuộc vào cả cách mình xác định vấn đề, đánh giá căn cứ, cân nhắc giá trị và nhận trách nhiệm.</p>
+<p>Hãy kết thúc bằng câu hỏi bạn đã chọn ở lời dẫn. Bạn có thể nêu điều mình chưa biết, một phương án khác và một điều kiện khiến mình thay đổi quyết định không? Nếu có, hãy sử dụng AI để kiểm tra tiếp, thay vì trao quyền chọn lựa cho nó.</p>
+</section>
+</article><article class="book-chapter section" id="ch013" aria-label="Phụ lục. Sáu biểu mẫu thực hành"><section id="src-phụ-lục.-sáu-biểu-mẫu-thực-hành">
+<h1>Phụ lục. Sáu biểu mẫu thực hành</h1>
+<p>Các mẫu dưới đây có thể sao chép ra giấy hoặc sử dụng trong hồ sơ công việc được phép. Chúng là phương tiện hỗ trợ suy nghĩ, không phải thang đánh giá khoa học.</p>
+</section>
+</article><article class="book-chapter sub" id="ch014" aria-label="Mẫu 1. Phiếu định vấn đề"><section id="src-mẫu-1.-phiếu-định-vấn-đề">
+<h2>Mẫu 1. Phiếu định vấn đề</h2>
+<ul>
+<li>Mục tiêu và lý do: …</li>
+<li>Hiện trạng và nguồn dữ liệu: …</li>
+<li>Giả thuyết ban đầu; điều chưa biết: …</li>
+<li>Ràng buộc: …</li>
+<li>Tiêu chí thành công: …</li>
+</ul>
+<p>Câu tự hỏi: Tôi đang mô tả vấn đề hay đã ngầm chọn sẵn lời giải?</p>
+</section>
+</article><article class="book-chapter sub" id="ch015" aria-label="Mẫu 2. Sổ kiểm chứng"><section id="src-mẫu-2.-sổ-kiểm-chứng">
+<h2>Mẫu 2. Sổ kiểm chứng</h2>
+<div class="table-scroll" role="region" aria-label="Bảng dữ liệu có thể cuộn ngang"><table tabindex="0">
+<thead>
+<tr>
+<th>Nhận định</th>
+<th>Nguồn/căn cứ</th>
+<th>Phạm vi</th>
+<th>Mức tin cậy</th>
+<th>Hành động</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>…</td>
+<td>…</td>
+<td>…</td>
+<td>…</td>
+<td>…</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ghi đủ căn cứ, một phần, chưa đủ hoặc bị bác bỏ; không gán mức tin cậy bằng con số nếu không có phương pháp thích hợp.</p>
+</section>
+</article><article class="book-chapter sub" id="ch016" aria-label="Mẫu 3. Ma trận lựa chọn"><section id="src-mẫu-3.-ma-trận-lựa-chọn">
+<h2>Mẫu 3. Ma trận lựa chọn</h2>
+<div class="table-scroll" role="region" aria-label="Bảng dữ liệu có thể cuộn ngang"><table tabindex="0">
+<thead>
+<tr>
+<th>Tiêu chí</th>
+<th>Trọng số</th>
+<th>A</th>
+<th>B</th>
+<th>Lý do và dữ liệu còn thiếu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>…</td>
+<td>…</td>
+<td>…</td>
+<td>…</td>
+<td>…</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tổng trọng số bằng 100%; kiểm tra điều kiện bắt buộc trước khi chấm điểm, rồi thử thay đổi trọng số hợp lý.</p>
+</section>
+</article><article class="book-chapter sub" id="ch017" aria-label="Mẫu 4. Bản ghi quyết định"><section id="src-mẫu-4.-bản-ghi-quyết-định">
+<h2>Mẫu 4. Bản ghi quyết định</h2>
+<ul>
+<li>Phương án chọn và lý do:</li>
+<li>Phương án không chọn và lý do:</li>
+<li>Giả định có thể làm thay đổi lựa chọn:</li>
+<li>Người chịu trách nhiệm:</li>
+<li>Mốc kiểm tra lại:</li>
+</ul>
+</section>
+</article><article class="book-chapter sub" id="ch018" aria-label="Mẫu 5. Kế hoạch thử"><section id="src-mẫu-5.-kế-hoạch-thử">
+<h2>Mẫu 5. Kế hoạch thử</h2>
+<ul>
+<li>Phạm vi thử và thời hạn:</li>
+<li>Việc làm, người phụ trách, mốc, bằng chứng:</li>
+<li>Chỉ số, đường cơ sở, mục tiêu:</li>
+<li>Điều kiện dừng hoặc quay lại cách cũ:</li>
+<li>Ngày xem xét kết quả:</li>
+</ul>
+</section>
+</article><article class="book-chapter sub" id="ch019" aria-label="Mẫu 6. Phản ánh cuối tuần"><section id="src-mẫu-6.-phản-ánh-cuối-tuần">
+<h2>Mẫu 6. Phản ánh cuối tuần</h2>
+<ul>
+<li>Điều đã quan sát được:</li>
+<li>Nhận định chưa kiểm chứng:</li>
+<li>Một sai sót hoặc bất đồng với AI:</li>
+<li>Điều chỉnh cho tuần tới:</li>
+<li>Một việc tôi có thể tự giải thích hoặc làm lại mà không nhìn câu trả lời AI:</li>
+</ul>
+<p>Bạn không cần sử dụng cả sáu mẫu trong mỗi nhiệm vụ. Chọn mẫu giúp giải quyết khó khăn thực sự, và tăng mức kiểm tra khi hậu quả nếu sai lớn hơn.</p>
+</section>
+</article><article class="book-chapter section" id="ch020" aria-label="Tài liệu tham khảo"><section id="src-tài-liệu-tham-khảo">
+<h1>Tài liệu tham khảo</h1>
+<p>[1] Autio, C., và cộng sự (2024). Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile. NIST AI 600-1. Mục 2.2, 2.4 và các hành động quản trị liên quan. <a href="https://doi.org/10.6028/NIST.AI.600-1" target="_blank" rel="noopener noreferrer">https://doi.org/10.6028/NIST.AI.600-1</a></p>
+<p>[2] Noy, S., &amp; Zhang, W. (2023). Experimental evidence on the productivity effects of generative artificial intelligence. Science, 381(6654), 187–192. <a href="https://doi.org/10.1126/science.adh2586" target="_blank" rel="noopener noreferrer">https://doi.org/10.1126/science.adh2586</a></p>
+<p>[3] Dell’Acqua, F., và cộng sự (2026). Navigating the jagged technological frontier: Field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality. Organization Science, 37(2), 403–423. <a href="https://doi.org/10.1287/orsc.2025.21838" target="_blank" rel="noopener noreferrer">https://doi.org/10.1287/orsc.2025.21838</a></p>
+<p>[4] Brynjolfsson, E., Li, D., &amp; Raymond, L. (2025). Generative AI at work. The Quarterly Journal of Economics, 140(2), 889–942. <a href="https://doi.org/10.1093/qje/qjae044" target="_blank" rel="noopener noreferrer">https://doi.org/10.1093/qje/qjae044</a></p>
+<p>[5] Buçinca, Z., Malaya, M. B., &amp; Gajos, K. Z. (2021). To trust or to think: Cognitive forcing functions can reduce overreliance on AI in AI-assisted decision-making. Proceedings of the ACM on Human-Computer Interaction, 5(CSCW1), Article 188. <a href="https://doi.org/10.1145/3449287" target="_blank" rel="noopener noreferrer">https://doi.org/10.1145/3449287</a></p>
+<p>[6] Wineburg, S., &amp; McGrew, S. (2019). Lateral reading and the nature of expertise: Reading less and learning more when evaluating digital information. Teachers College Record, 121(11), 1–40. <a href="https://doi.org/10.1177/016146811912101102" target="_blank" rel="noopener noreferrer">https://doi.org/10.1177/016146811912101102</a></p>
+<p>[7] Klein, G. (2007). Performing a project premortem. Harvard Business Review, September 2007. <a href="https://hbr.org/2007/09/performing-a-project-premortem" target="_blank" rel="noopener noreferrer">https://hbr.org/2007/09/performing-a-project-premortem</a></p>
+<p>[8] Lee, H.-P., Sarkar, A., Tankelevitch, L., Drosos, I., Rintel, S., Banks, R., &amp; Wilson, N. (2025). The impact of generative AI on critical thinking: Self-reported reductions in cognitive effort and confidence effects from a survey of knowledge workers. Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems, Article 1121, 1–22. <a href="https://doi.org/10.1145/3706598.3713778" target="_blank" rel="noopener noreferrer">https://doi.org/10.1145/3706598.3713778</a></p>
+<p>[9] Chi, M. T. H., &amp; Wylie, R. (2014). The ICAP framework: Linking cognitive engagement to active learning outcomes. Educational Psychologist, 49(4), 219–243. <a href="https://doi.org/10.1080/00461520.2014.965823" target="_blank" rel="noopener noreferrer">https://doi.org/10.1080/00461520.2014.965823</a></p>
+</section>
+</article></div></div></section>
+</main><footer><div class="wrap"><strong>AI BOOK CREATOR ULTIMATE</strong><p>Ấn bản đọc trực tuyến · AI Francis Thành · 2026.</p><a href="#top">Về đầu trang ↑</a></div></footer><script>(function(){
+'use strict';
+function fold(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase().trim();}
+function match(title,q){return fold(title).includes(fold(q));}
+function nextSize(current,step){return Math.max(80,Math.min(150,current+step*10));}
+if(typeof module!=='undefined'&&module.exports){module.exports={fold,match,nextSize};return;}
+const root=document.documentElement, state={size:100};
+const sizeOut=document.getElementById('font-size'), search=document.getElementById('chapter-search'), count=document.getElementById('search-count');
+const items=Array.from(document.querySelectorAll('.reader-toc li'));
+function applySize(){root.style.setProperty('--read-size',(1.13*state.size/100).toFixed(3)+'rem');sizeOut.textContent=state.size+'%';}
+document.querySelectorAll('[data-size]').forEach(b=>b.addEventListener('click',()=>{state.size=nextSize(state.size,Number(b.dataset.size));applySize();}));
+document.getElementById('reset-size').addEventListener('click',()=>{state.size=100;applySize();});
+function filter(){let visible=0;items.forEach(li=>{li.hidden=!match(li.dataset.title,search.value);if(!li.hidden)visible++;});count.textContent=search.value.trim()?visible+' / '+items.length+' mục khớp':'';}
+search.addEventListener('input',filter);
+function current(){const hash=location.hash; document.querySelectorAll('.reader-toc a').forEach(a=>{if(a.getAttribute('href')===hash)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}
+window.addEventListener('hashchange',current);current();
+})();
+</script></body></html>
