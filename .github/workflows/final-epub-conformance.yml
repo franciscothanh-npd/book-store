@@ -1,0 +1,23 @@
+name: Final EPUB conformance - BOOK-001 v1.1
+on:
+  push:
+    branches: ['release-qa/epub-v1.1']
+permissions:
+  contents: read
+jobs:
+  final-conformance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify exact published edition
+        run: |
+          printf '%s  %s\n' '7418d160aee7f8187f9c8fe1314a2e0de6939018555f42f98fd9e3e122e67bab' 'books/BOOK-001/assets/AI_DOI_TAC_TU_DUY_v1.1.epub' | sha256sum --check
+      - name: Official W3C EPUBCheck v5.4.0
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --silent --show-error 'https://github.com/w3c/epubcheck/releases/download/v5.4.0/epubcheck-5.4.0.zip' -o "${RUNNER_TEMP}/epubcheck.zip"
+          unzip -q "${RUNNER_TEMP}/epubcheck.zip" -d "${RUNNER_TEMP}"
+          java -jar "${RUNNER_TEMP}/epubcheck-5.4.0/epubcheck.jar" --version
+          java -jar "${RUNNER_TEMP}/epubcheck-5.4.0/epubcheck.jar" 'books/BOOK-001/assets/AI_DOI_TAC_TU_DUY_v1.1.epub'
